@@ -1,0 +1,9 @@
+---
+# cPanel Git Version Control: "Deploy HEAD Commit" copies the site into the
+# document root of tanvir.zahirislam.com.
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/zisplvub/tanvir.zahirislam.com/
+    - /bin/mkdir -p $DEPLOYPATH
+    - /bin/cp index.html data.js .htaccess $DEPLOYPATH
+    - /bin/cp -R img $DEPLOYPATH

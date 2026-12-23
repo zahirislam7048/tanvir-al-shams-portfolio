@@ -49,4 +49,6 @@ GitHub Pages on a private repository needs a paid GitHub plan. On a free plan, m
 5. In cPanel **Domains**, create the subdomain (or edit it) with its document root set to `repositories/tanvir-al-shams-portfolio`.
 6. After each push to GitHub, open **Git Version Control → Manage → Pull or Deploy → Update from Remote**.
 
+Alternatively, keep the subdomain's own document root (`/home/zisplvub/tanvir.zahirislam.com`) and use **Pull or Deploy → Deploy HEAD Commit**: `.cpanel.yml` copies `index.html`, `data.js`, `.htaccess` and `img/` there. If the document root is elsewhere, change `DEPLOYPATH` in `.cpanel.yml`.
+
 The `.htaccess` file hides the `.git` folder and this README from visitors.
