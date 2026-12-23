@@ -39,3 +39,14 @@ Then open http://localhost:8000.
 2. Under **Source**, choose **Deploy from a branch**, then branch `main` and folder `/ (root)`.
 
 GitHub Pages on a private repository needs a paid GitHub plan. On a free plan, make the repository public first.
+
+## Hosting on cPanel (Namecheap) with Git Version Control
+
+1. In cPanel, open **Terminal** and run `ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519 -N ""`, then `cat ~/.ssh/id_ed25519.pub`.
+2. On GitHub, open this repository's **Settings → Deploy keys → Add deploy key**, paste the key and leave write access off.
+3. Back in the cPanel Terminal, run `ssh -T git@github.com` once and answer `yes`.
+4. In cPanel, open **Git Version Control → Create**. Clone URL: `git@github.com:zahirislam7048/tanvir-al-shams-portfolio.git`. Repository path: `repositories/tanvir-al-shams-portfolio`.
+5. In cPanel **Domains**, create the subdomain (or edit it) with its document root set to `repositories/tanvir-al-shams-portfolio`.
+6. After each push to GitHub, open **Git Version Control → Manage → Pull or Deploy → Update from Remote**.
+
+The `.htaccess` file hides the `.git` folder and this README from visitors.
