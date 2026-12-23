@@ -376,6 +376,369 @@ window.PROJECTS=[
     788
    ]
   ]
+ },
+ {
+  "slug": "vacation-house-ukukhola",
+  "name": "Vacation House",
+  "loc": "Ukukhola, Narayanganj",
+  "client": "",
+  "type": "Vacation house",
+  "cat": "Vacation house",
+  "text": [
+   "A weekend vacation house in Ukukhola, Narayanganj, set low in a planted garden.",
+   "Architectural visualisation by Ar. Tanvir Al Shams."
+  ],
+  "year": "2026",
+  "behance": "https://www.behance.net/gallery/246322675/vaction-house-ukukhola-narayangonj",
+  "imgs": [
+   [
+    "img/vacation-house-ukukhola-0.jpg",
+    1400,
+    1076
+   ]
+  ]
+ },
+ {
+  "slug": "nyza-castle",
+  "name": "Nyza Castle",
+  "loc": "Basundhara, Dhaka",
+  "client": "",
+  "type": "Residential building",
+  "cat": "Residential",
+  "text": [
+   "A residential building in Basundhara, Dhaka, with a brick and concrete façade and deep balconies.",
+   "Architectural design and 3D visualisation by Ar. Tanvir Al Shams."
+  ],
+  "year": "2026",
+  "behance": "https://www.behance.net/gallery/246322889/nyza-castle-basundhara-dhaka",
+  "imgs": [
+   [
+    "img/nyza-castle-0.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/nyza-castle-1.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/nyza-castle-2.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/nyza-castle-3.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/nyza-castle-4.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/nyza-castle-5.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/nyza-castle-6.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/nyza-castle-7.jpg",
+    1400,
+    788
+   ]
+  ]
+ },
+ {
+  "slug": "vacation-house-nawabganj",
+  "name": "Vacation House",
+  "loc": "Nawabganj, Dhaka",
+  "client": "",
+  "type": "Vacation house",
+  "cat": "Vacation house",
+  "text": [
+   "A vacation house in Nawabganj, Dhaka: stacked volumes in timber, brick and grey render around a landscaped garden, a car porch and roof terraces.",
+   "Architectural design and 3D visualisation by Ar. Tanvir Al Shams."
+  ],
+  "year": "2026",
+  "behance": "https://www.behance.net/gallery/246322577/vacation-house-nowabgonj-dhaka",
+  "imgs": [
+   [
+    "img/vacation-house-nawabganj-0.jpg",
+    1400,
+    941
+   ],
+   [
+    "img/vacation-house-nawabganj-1.jpg",
+    1400,
+    941
+   ],
+   [
+    "img/vacation-house-nawabganj-2.jpg",
+    1400,
+    941
+   ],
+   [
+    "img/vacation-house-nawabganj-4.jpg",
+    1400,
+    941
+   ],
+   [
+    "img/vacation-house-nawabganj-6.jpg",
+    1400,
+    941
+   ],
+   [
+    "img/vacation-house-nawabganj-8.jpg",
+    1400,
+    1400
+   ],
+   [
+    "img/vacation-house-nawabganj-9.jpg",
+    1400,
+    1400
+   ],
+   [
+    "img/vacation-house-nawabganj-10.jpg",
+    1400,
+    941
+   ],
+   [
+    "img/vacation-house-nawabganj-11.jpg",
+    1400,
+    941
+   ],
+   [
+    "img/vacation-house-nawabganj-12.jpg",
+    1400,
+    941
+   ],
+   [
+    "img/vacation-house-nawabganj-14.jpg",
+    1400,
+    941
+   ],
+   [
+    "img/vacation-house-nawabganj-17.jpg",
+    1042,
+    932
+   ],
+   [
+    "img/vacation-house-nawabganj-19.jpg",
+    1400,
+    941
+   ],
+   [
+    "img/vacation-house-nawabganj-20.jpg",
+    1400,
+    941
+   ],
+   [
+    "img/vacation-house-nawabganj-23.jpg",
+    1400,
+    941
+   ]
+  ]
+ },
+ {
+  "slug": "fulhor-residence",
+  "name": "Fulhor Residence",
+  "loc": "Bangladesh",
+  "client": "",
+  "type": "Residential building",
+  "cat": "Residential",
+  "text": [
+   "A residential building with a brick-red façade and recessed balconies.",
+   "Architectural design and 3D visualisation by Ar. Tanvir Al Shams."
+  ],
+  "year": "2026",
+  "behance": "https://www.behance.net/gallery/246322967/fulhor-residence",
+  "imgs": [
+   [
+    "img/fulhor-residence-0.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/fulhor-residence-1.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/fulhor-residence-2.jpg",
+    1400,
+    788
+   ]
+  ]
+ },
+ {
+  "slug": "office-interior",
+  "name": "Office Interior",
+  "loc": "Dhaka",
+  "client": "",
+  "type": "Office interior",
+  "cat": "Interior",
+  "text": [
+   "An office interior with timber wall panels, private cabins and a reception area.",
+   "Interior design and 3D visualisation by Ar. Tanvir Al Shams."
+  ],
+  "year": "2026",
+  "behance": "https://www.behance.net/gallery/246323767/office-interior",
+  "imgs": [
+   [
+    "img/office-interior-0.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/office-interior-1.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/office-interior-2.jpg",
+    1400,
+    788
+   ]
+  ]
+ },
+ {
+  "slug": "idc-interior",
+  "name": "IDC Interior",
+  "loc": "Dhaka",
+  "client": "",
+  "type": "Office interior",
+  "cat": "Interior",
+  "text": [
+   "An open-plan office interior in Dhaka with long workstations, linear lighting, a perforated ceiling and a planted green wall.",
+   "Interior design and 3D visualisation by Ar. Tanvir Al Shams."
+  ],
+  "year": "2026",
+  "behance": "https://www.behance.net/gallery/246343397/idc-interior",
+  "imgs": [
+   [
+    "img/idc-interior-0.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/idc-interior-1.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/idc-interior-2.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/idc-interior-3.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/idc-interior-4.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/idc-interior-5.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/idc-interior-6.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/idc-interior-7.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/idc-interior-8.jpg",
+    1400,
+    788
+   ]
+  ]
+ },
+ {
+  "slug": "mixed-use-building",
+  "name": "Mixed-use Building",
+  "loc": "Dhaka",
+  "client": "",
+  "type": "Mixed-use building",
+  "cat": "Mixed use",
+  "text": [
+   "A mixed-use building in Dhaka with a glazed commercial base and residential floors above.",
+   "Architectural design and 3D visualisation by Ar. Tanvir Al Shams."
+  ],
+  "year": "2026",
+  "behance": "https://www.behance.net/gallery/246323545/mixed-use-builing",
+  "imgs": [
+   [
+    "img/mixed-use-building-0.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/mixed-use-building-1.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/mixed-use-building-2.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/mixed-use-building-3.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/mixed-use-building-4.jpg",
+    1400,
+    788
+   ],
+   [
+    "img/mixed-use-building-5.jpg",
+    1400,
+    788
+   ]
+  ]
+ },
+ {
+  "slug": "4k-basundhara",
+  "name": "4K Basundhara",
+  "loc": "Basundhara, Dhaka",
+  "client": "",
+  "type": "Residential building",
+  "cat": "Residential",
+  "text": [
+   "A residential building in Basundhara, Dhaka, with a planted roof terrace.",
+   "Architectural design and 3D visualisation by Ar. Tanvir Al Shams."
+  ],
+  "year": "2026",
+  "behance": "https://www.behance.net/gallery/246323669/4k-basundhara",
+  "imgs": [
+   [
+    "img/4k-basundhara-0.jpg",
+    959,
+    982
+   ],
+   [
+    "img/4k-basundhara-1.jpg",
+    1054,
+    1060
+   ]
+  ]
  }
 ];
-window.MORE=[{"name": "Vacation House", "loc": "Ukukhola, Narayanganj", "cat": "Vacation house"}, {"name": "Nyza Castle", "loc": "Basundhara, Dhaka", "cat": "Residential"}, {"name": "Vacation House", "loc": "Nawabganj, Dhaka", "cat": "Vacation house"}, {"name": "Fulhor Residence", "loc": "Bangladesh", "cat": "Residential"}, {"name": "Office Interior", "loc": "Dhaka", "cat": "Interior"}, {"name": "IDC Interior", "loc": "Dhaka", "cat": "Interior"}, {"name": "Mixed-use Building", "loc": "Dhaka", "cat": "Mixed use"}, {"name": "4K Basundhara", "loc": "Basundhara, Dhaka", "cat": "Building"}];
+window.MORE=[];
