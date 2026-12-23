@@ -10,7 +10,7 @@ The site switches pages with the part of the address after `#`:
 
 - `#` home: every project in one long list, with its pictogram, name, location and image
 - `#residential`, `#resorts`, `#vacation-houses`, `#interiors`, `#mixed-use`: the list filtered by type
-- `#p-<project>`: one project, for example `#p-dreamway-lucentia`, with data on the left, a sideways gallery and text on the right
+- `#p-<project>`: one project, for example `#p-dreamway-lucentia`. Clicking a project in the list zooms its image into this page. The data stays fixed on the left; the images and description scroll sideways on the right with the mouse wheel or arrow keys. Phones show the same content top to bottom.
 - `#about`, `#experience`, `#studio`: background pages, also in the menu behind the three-line button
 - `#contact`: contact details and a form that opens WhatsApp
 

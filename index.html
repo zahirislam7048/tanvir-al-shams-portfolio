@@ -61,29 +61,36 @@ header.menu-open .menu{display:flex}
 .noimg{display:grid;place-items:center;aspect-ratio:16/9;background:var(--soft);color:var(--mute);font-size:11px;text-transform:uppercase}
 .none{text-align:center;color:var(--mute);padding:80px 0;text-transform:uppercase;font-size:12px}
 
-/* project page */
-.pp{display:grid;grid-template-columns:minmax(0,160px) minmax(0,1fr) minmax(0,300px);gap:44px;padding:32px 30px 0;align-items:start}
-.pp .data{text-align:right;display:flex;flex-direction:column;align-items:flex-end;position:sticky;top:96px}
-.pp .ico{width:50px;height:50px;margin-bottom:28px}.pp .ico svg{width:34px;height:34px}
-.pp h1{font-size:17px;font-weight:400;margin:0 0 6px;line-height:1.3}
-.pp .data .loc{font-size:14px;color:var(--mute);text-transform:uppercase;margin:0 0 50px}
-.pp dl{margin:0;display:grid;gap:18px}
-.pp dt{font-size:11px;color:var(--mute);text-transform:uppercase}
-.pp dd{margin:2px 0 0;font-size:14px;text-transform:uppercase}
-.share{margin-top:60px}
+/* project page: fixed data column, sideways strip of images and text */
+.pv{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);column-gap:44px;height:calc(100vh - 64px);height:calc(100dvh - 64px)}
+.pv .data{display:flex;flex-direction:column;align-items:flex-end;text-align:right;padding:32px 0 30px 20px;overflow-y:auto;scrollbar-width:none}
+.pv .ico{width:50px;height:50px;margin-bottom:28px;flex:none}.pv .ico svg{width:34px;height:34px}
+.pv h1{font-size:17px;font-weight:400;margin:0 0 6px;line-height:1.3}
+.pv .loc{font-size:14px;color:var(--mute);text-transform:uppercase;margin:0}
+.pv .yr{font-size:14px;color:var(--mute);margin:56px 0 30px}
+.pv dl{margin:0;display:grid;gap:16px}
+.pv dt{font-size:11px;color:var(--mute);text-transform:uppercase}
+.pv dd{margin:2px 0 0;font-size:14px;line-height:1.25;text-transform:uppercase}
+.share{margin-top:auto;padding-top:40px}
 .share .mute{font-size:11px;text-transform:uppercase;display:block;margin-bottom:6px}
 .share div{display:flex;gap:6px;justify-content:flex-end}
-.share a{width:24px;height:24px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:10px;font-weight:500}
-.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;scrollbar-width:none}
-.gal::-webkit-scrollbar{display:none}
-.gal img{flex:none;height:min(72vh,690px);width:auto;max-width:none;scroll-snap-align:start}
-.galnav{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:12px;color:var(--mute)}
-.galnav button{background:none;border:0;cursor:pointer;min-width:44px;min-height:44px;font-size:12px;text-transform:uppercase;color:var(--ink)}
-.galnav button:disabled{color:var(--mute);cursor:default}
-.pp .text p{margin:0 0 18px;font-size:14px;line-height:1.6}
-.next{display:flex;justify-content:space-between;padding:60px 30px 0;font-size:12px;text-transform:uppercase}
-.next span{color:var(--mute);display:block}
-.next a:last-child{text-align:right}
+.share a{width:24px;height:24px;display:grid;place-items:center}
+.share svg{width:18px;height:18px}
+.strip{display:flex;gap:44px;overflow-x:auto;overflow-y:hidden;padding:32px 30px 30px 0;align-items:flex-start;scrollbar-width:thin;overscroll-behavior-x:contain}
+.strip:focus-visible{outline-offset:-4px}
+.strip img{flex:none;height:calc(100vh - 64px - 62px);height:calc(100dvh - 64px - 62px);width:auto;max-width:none}
+.strip .txt{flex:none;width:300px}
+.strip .txt p{margin:0 0 16px;font-size:14px;line-height:1.45}
+.strip .txt ul{margin:0 0 16px;padding:0;list-style:none;font-size:14px;line-height:1.6}
+.strip .txt ul li::before{content:"– "}
+.strip .txt a{text-decoration:underline;text-underline-offset:3px}
+.strip .end{flex:none;width:300px;display:grid;gap:40px;align-content:start}
+.strip .end a{display:block;font-size:14px}
+.strip .end span{display:block;font-size:11px;color:var(--mute);text-transform:uppercase;margin-bottom:8px}
+.strip .end img{height:auto;width:300px;aspect-ratio:3/2;object-fit:cover;margin-bottom:10px}
+.hint{position:fixed;right:30px;bottom:14px;font-size:11px;color:var(--mute);text-transform:uppercase;pointer-events:none;transition:opacity .4s}
+.zoom{position:fixed;z-index:50;margin:0;object-fit:cover;pointer-events:none;transform-origin:0 0}
+body.proj footer{display:none}
 
 /* pages */
 .page{max-width:1180px;margin:0 auto;padding:60px 30px 0}
@@ -141,13 +148,17 @@ footer{padding:110px 30px 30px}
   .item .side{flex-direction:row;align-items:flex-start;text-align:left;gap:14px}
   .item .ico{margin:0;flex:none}
   .idx{width:auto;margin:16px 16px 0}
-  .pp{grid-template-columns:minmax(0,1fr);gap:28px;padding:20px 16px 0}
-  .pp .data{position:static;align-items:flex-start;text-align:left}
-  .pp .data .loc{margin-bottom:24px}
-  .pp dl{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .share{margin-top:28px}.share div{justify-content:flex-start}
-  .gal img{height:min(60vh,420px)}
-  .next{padding:40px 16px 0}
+  .pv{grid-template-columns:minmax(0,1fr);height:auto}
+  .pv .data{align-items:flex-start;text-align:left;padding:20px 16px 0;overflow:visible}
+  .pv .yr{margin:20px 0}
+  .pv dl{grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+  .share{margin-top:24px;padding-top:0}.share div{justify-content:flex-start}
+  .strip{display:block;overflow:visible;padding:24px 16px 0}
+  .strip img{width:100%;height:auto;margin-bottom:12px}
+  .strip .txt,.strip .end{width:auto;margin:20px 0 32px}
+  .strip .end img{width:100%}
+  .hint{display:none}
+  body.proj footer{display:block}
   .page{padding:36px 16px 0}
   .big{margin-bottom:44px}
   .two{grid-template-columns:minmax(0,1fr)}
@@ -185,7 +196,7 @@ footer{padding:110px 30px 30px}
 
 <main>
   <section class="view" id="v-home"><div class="idx" id="idx"></div></section>
-  <section class="view" id="v-project"><div id="pp"></div></section>
+  <section class="view" id="v-project"><div id="pp"></div><p class="hint" id="hint" aria-hidden="true">Scroll →</p></section>
 
   <section class="view" id="v-about">
     <div class="page">
@@ -317,41 +328,93 @@ const drawIndex = () => {
 };
 
 // project page
+const ICON = {
+  mail: '<svg viewBox="0 0 18 18" aria-hidden="true"><rect x="1" y="1" width="16" height="16" fill="none" stroke="currentColor"/><path d="M4 6l5 4 5-4M4 6v7h10V6" fill="none" stroke="currentColor"/></svg>',
+  fb: '<svg viewBox="0 0 18 18" aria-hidden="true"><rect x="1" y="1" width="16" height="16" fill="currentColor"/><path d="M10 15V9.5h1.8l.3-2H10V6.3c0-.6.2-1 1-1h1.1V3.6c-.2 0-.9-.1-1.6-.1-1.6 0-2.6 1-2.6 2.7v1.3H6.1v2h1.8V15z" fill="var(--bg)"/></svg>',
+  in: '<svg viewBox="0 0 18 18" aria-hidden="true"><rect x="1" y="1" width="16" height="16" fill="currentColor"/><path d="M4.3 7h2v6.5h-2zM5.3 4a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2M7.6 7h1.9v.9c.3-.5.9-1 1.9-1 2 0 2.3 1.3 2.3 3v3.6h-2v-3.2c0-.8 0-1.7-1-1.7s-1.2.8-1.2 1.7v3.2h-2z" fill="var(--bg)"/></svg>',
+  x: '<svg viewBox="0 0 18 18" aria-hidden="true"><rect x="1" y="1" width="16" height="16" fill="currentColor"/><path d="M5 4.5h2.4l2.1 3 2.6-3h1.1L9.9 8.1l3.4 5.4h-2.4L8.7 10.3 5.9 13.5H4.8l3.4-3.9z" fill="var(--bg)"/></svg>'
+};
 const drawProject = slug => {
   const i = P.findIndex(p => p.slug === slug);
   if (i < 0) return false;
   const p = P[i], prev = P[(i - 1 + P.length) % P.length], next = P[(i + 1) % P.length];
-  const rows = [['Year', p.year], ['Client', p.client], ['Typology', p.type], ['Architect', 'Ar. Tanvir Al Shams'], ['Studio', 'IN LINE Architects BD']].filter(r => r[1]);
-  const url = encodeURIComponent(p.behance);
+  const rows = [['Location', p.loc], ['Client', p.client], ['Typology', p.type], ['Architect', 'Ar. Tanvir Al Shams'], ['Studio', 'IN LINE Architects BD'], ['Images', String(p.imgs.length)]].filter(r => r[1]);
+  const u = encodeURIComponent(p.behance), t = encodeURIComponent(p.name + ' by Ar. Tanvir Al Shams');
+  const pic = (f, k) => `<img src="${esc(f[0])}" width="${f[1]}" height="${f[2]}" style="aspect-ratio:${f[1]}/${f[2]}" alt="${esc(p.name)}, image ${k + 1} of ${p.imgs.length}"${k > 1 ? ' loading="lazy"' : ''}>`;
+  const paras = p.text.map(x => {
+    const m = /^Features:\s*(.*)$/.exec(x);
+    return m ? `<p>Features</p><ul>${m[1].replace(/\.$/, '').split(/,\s*|\s+and\s+/).map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : `<p>${esc(x)}</p>`;
+  }).join('');
   $('pp').innerHTML = `
-    <div class="pp">
+    <div class="pv">
       <div class="data">
         <div class="ico">${glyph(p, i)}</div>
         <h1>${esc(p.name)}</h1>
         <p class="loc">${esc(p.loc)}</p>
+        <p class="yr">${esc(p.year)}</p>
         <dl>${rows.map(r => `<div><dt>${r[0]}</dt><dd>${esc(r[1])}</dd></div>`).join('')}</dl>
         <div class="share"><span class="mute">Share</span><div>
-          <a href="https://www.facebook.com/sharer/sharer.php?u=${url}" target="_blank" rel="noopener" aria-label="Share on Facebook">f</a>
-          <a href="https://www.linkedin.com/sharing/share-offsite/?url=${url}" target="_blank" rel="noopener" aria-label="Share on LinkedIn">in</a>
-          <a href="https://wa.me/?text=${encodeURIComponent(p.name + ' by Ar. Tanvir Al Shams ' + p.behance)}" target="_blank" rel="noopener" aria-label="Share on WhatsApp">wa</a>
-          <a href="${esc(p.behance)}" target="_blank" rel="noopener" aria-label="View on Behance">Bē</a>
+          <a href="mailto:?subject=${t}&body=${u}" aria-label="Share by email">${ICON.mail}</a>
+          <a href="https://www.facebook.com/sharer/sharer.php?u=${u}" target="_blank" rel="noopener" aria-label="Share on Facebook">${ICON.fb}</a>
+          <a href="https://www.linkedin.com/sharing/share-offsite/?url=${u}" target="_blank" rel="noopener" aria-label="Share on LinkedIn">${ICON.in}</a>
+          <a href="https://x.com/intent/post?text=${t}&url=${u}" target="_blank" rel="noopener" aria-label="Share on X">${ICON.x}</a>
         </div></div>
       </div>
-      <div>
-        <div class="gal" id="gal" tabindex="0" aria-label="${esc(p.name)} images">${p.imgs.map((f, k) => `<img src="${esc(f[0])}" width="${f[1]}" height="${f[2]}" style="aspect-ratio:${f[1]}/${f[2]}" alt="${esc(p.name)}, image ${k + 1}"${k ? ' loading="lazy"' : ''}>`).join('')}</div>
-        ${p.imgs.length > 1 ? `<div class="galnav"><button type="button" id="gprev">Previous</button><span id="gcount">1 / ${p.imgs.length}</span><button type="button" id="gnext">Next</button></div>` : ''}
+      <div class="strip" id="strip" tabindex="0" aria-label="${esc(p.name)}: images and description">
+        ${pic(p.imgs[0], 0)}
+        <div class="txt">${paras}<p><a href="${esc(p.behance)}" target="_blank" rel="noopener">View the full project on Behance ↗</a></p></div>
+        ${p.imgs.slice(1).map((f, k) => pic(f, k + 1)).join('')}
+        <div class="end">
+          <a href="#p-${next.slug}"><span>Next project</span><img src="${esc(next.imgs[0][0])}" alt="" loading="lazy">${esc(next.name)}</a>
+          <a href="#p-${prev.slug}"><span>Previous project</span>${esc(prev.name)}</a>
+          <a href="#"><span>All projects</span>Back to the index</a>
+        </div>
       </div>
-      <div class="text">${p.text.map(t => `<p>${esc(t)}</p>`).join('')}</div>
-    </div>
-    <div class="next"><a href="#p-${prev.slug}"><span>Previous</span>${esc(prev.name)}</a><a href="#p-${next.slug}"><span>Next</span>${esc(next.name)}</a></div>`;
+    </div>`;
   document.title = `${p.name} | Ar Tanvir Al Shams`;
-  const gal = $('gal'), imgs = [...gal.children];
-  const cur = () => { const g = gal.getBoundingClientRect().left; let k = 0; imgs.forEach((im, j) => { if (im.getBoundingClientRect().left - g <= 4) k = j; }); return k; };
-  const go = k => { const im = imgs[Math.max(0, Math.min(imgs.length - 1, k))]; gal.scrollBy({ left: im.getBoundingClientRect().left - gal.getBoundingClientRect().left, behavior: 'smooth' }); };
-  const upd = () => { if (!$('gcount')) return; const k = cur(); $('gcount').textContent = `${k + 1} / ${imgs.length}`; $('gprev').disabled = k === 0; $('gnext').disabled = gal.scrollLeft + gal.clientWidth >= gal.scrollWidth - 4; };
-  if ($('gprev')) { $('gprev').onclick = () => go(cur() - 1); $('gnext').onclick = () => go(cur() + 1); gal.addEventListener('scroll', upd, { passive: true }); imgs.forEach(im => im.addEventListener('load', upd)); requestAnimationFrame(upd); }
-  gal.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(cur() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur() - 1); } });
+  const strip = $('strip'), hint = $('hint');
+  hint.style.opacity = 1;
+  strip.addEventListener('scroll', () => { hint.style.opacity = strip.scrollLeft > 40 ? 0 : 1; }, { passive: true });
+  strip.addEventListener('wheel', e => {
+    if (!wide.matches || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+    e.preventDefault(); strip.scrollLeft += e.deltaY;
+  }, { passive: false });
+  strip.addEventListener('keydown', e => {
+    if (!wide.matches) return;
+    const d = { ArrowRight: 1, ArrowLeft: -1, PageDown: 1, PageUp: -1 }[e.key];
+    if (d) { e.preventDefault(); strip.scrollBy({ left: d * strip.clientWidth * .8, behavior: 'smooth' }); }
+  });
+  if (wide.matches) strip.focus({ preventScroll: true });
   return true;
+};
+const wide = matchMedia('(min-width: 981px)');
+
+// zoom from the index image into the project page
+let zoomFrom = null;
+$('idx').addEventListener('click', e => {
+  const a = e.target.closest('a.item[href^="#p-"]');
+  if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+  const im = a.querySelector('.pic img');
+  if (im && !matchMedia('(prefers-reduced-motion: reduce)').matches) zoomFrom = { src: im.currentSrc || im.src, r: im.getBoundingClientRect() };
+});
+const zoomIn = () => {
+  const z = zoomFrom; zoomFrom = null;
+  const target = document.querySelector('#strip img');
+  if (!z || !target) return;
+  const r2 = target.getBoundingClientRect(), r1 = z.r;
+  if (!r2.width || !r1.width) return;
+  const c = document.createElement('img');
+  c.className = 'zoom'; c.src = z.src; c.alt = '';
+  Object.assign(c.style, { left: r2.left + 'px', top: r2.top + 'px', width: r2.width + 'px', height: r2.height + 'px' });
+  document.body.appendChild(c);
+  target.style.visibility = 'hidden';
+  const rest = document.querySelectorAll('.pv .data, .strip > :not(:first-child)');
+  rest.forEach(el => el.animate([{ opacity: 0 }, { opacity: 0, offset: .45 }, { opacity: 1 }], { duration: 750, easing: 'ease-out' }));
+  const sx = r1.width / r2.width, sy = r1.height / r2.height;
+  c.animate([
+    { transform: `translate(${r1.left - r2.left}px, ${r1.top - r2.top}px) scale(${sx}, ${sy})` },
+    { transform: 'none' }
+  ], { duration: 620, easing: 'cubic-bezier(.2,.7,.2,1)' }).finished.then(() => { target.style.visibility = ''; c.remove(); });
 };
 
 // about, experience, studio
@@ -389,11 +452,13 @@ const route = () => {
   else if (catLabel[hs]) cat = hs;
   if (v === 'home') drawIndex();
   document.querySelectorAll('.view').forEach(s => s.classList.toggle('on', s.id === 'v-' + v));
+  document.body.classList.toggle('proj', v === 'project');
   document.querySelectorAll('#cats a').forEach(a => a.classList.toggle('on', a.dataset.c === cat));
   document.querySelectorAll('#menu a').forEach(a => a.classList.toggle('on', a.dataset.v === v));
   if (v !== 'project') document.title = v === 'home' ? (cat ? `${catLabel[cat]} | Ar Tanvir Al Shams` : BASE) : `${v[0].toUpperCase() + v.slice(1)} | Ar Tanvir Al Shams`;
   closeMenu();
   window.scrollTo(0, 0);
+  if (v === 'project') zoomIn(); else zoomFrom = null;
 };
 const closeMenu = () => { $('hdr').classList.remove('menu-open'); $('burger').setAttribute('aria-expanded', 'false'); };
 $('burger').addEventListener('click', () => { const o = $('hdr').classList.toggle('menu-open'); $('burger').setAttribute('aria-expanded', String(o)); });
