@@ -4,315 +4,275 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ar Tanvir Al Shams | Best Architect in Bangladesh</title>
-<meta name="claude:search" content="Portfolio website of an architect in Dhaka, Bangladesh. Visitors browse residential towers, resorts and vacation houses as a project index with large renderings, open each project for its data and image gallery, read the architect's background and send a message by WhatsApp. Clean white architecture-studio layout with large type and full-width images.">
+<meta name="claude:search" content="Portfolio website of an architect in Dhaka, Bangladesh, laid out like an architecture studio site. A long centred index pairs each project's small pictogram, name and location with a large rendering; a category bar and search filter it, and each project opens a page with data, a sideways image gallery and text. Collapsible email, office, phone and social sections and a WhatsApp contact form sit at the bottom.">
 <meta name="description" content="Ar. Tanvir Al Shams is the principal architect of IN LINE Architects BD in Dhaka, designing residential buildings, resorts, vacation houses and interiors across Bangladesh.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111111);--ink:light-dark(#111111,#f2f2f2);--mute:light-dark(#7d7d7d,#9a9a9a);--line:light-dark(#e4e4e4,#2a2a2a);--soft:light-dark(#f4f4f2,#1b1b1b);--acc:light-dark(#c8102e,#ff4d5e)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101010);--ink:light-dark(#000,#f0f0f0);--ink2:light-dark(#1b1b1b,#e2e2e2);--mute:light-dark(#898989,#8f8f8f);--line:light-dark(#e6e6e6,#2a2a2a);--soft:light-dark(#f3f3f3,#1c1c1c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%;height:auto;background:var(--soft)}
-button{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-.wrap{max-width:1360px;margin:0 auto;padding:0 clamp(16px,3vw,40px)}
-.label{font-size:13px;color:var(--mute)}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.up{text-transform:uppercase}
+.mute{color:var(--mute)}
 
 /* header */
-header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid transparent}
-header.scrolled{border-color:var(--line)}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:24px;height:68px}
-.logo{display:flex;align-items:center;gap:12px;font-weight:600;font-size:15px;line-height:1.1}
-.mark{width:34px;height:34px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:13px;font-weight:600;letter-spacing:.02em}
-.logo small{display:block;font-weight:400;color:var(--mute);font-size:12px}
-nav{display:flex;gap:clamp(16px,3vw,44px);font-size:15px}
-nav a{padding:10px 0;color:var(--mute)}
-nav a:hover,nav a.on{color:var(--ink)}
-nav a.on::before{content:"";display:inline-block;width:6px;height:6px;background:var(--acc);margin-right:8px;vertical-align:2px}
-.menu{display:none;background:none;border:0;width:44px;height:44px;padding:10px;cursor:pointer}
-.menu i{display:block;height:2px;background:var(--ink);margin:6px 0}
+header{position:sticky;top:0;z-index:30;background:var(--bg);height:64px;display:grid;grid-template-columns:200px minmax(0,1fr) 200px;align-items:center;padding:0 30px}
+.home{display:flex;align-items:center;gap:10px;height:44px}
+.mark{width:42px;height:21px;display:block}
+.burger{display:none;width:42px;height:21px;flex-direction:column;justify-content:space-between;background:none;border:0;padding:0;cursor:pointer}
+.burger i{height:4px;background:var(--ink);display:block}
+header:hover .mark,header.menu-open .mark{display:none}
+header:hover .burger,header.menu-open .burger{display:flex}
+.menu{position:absolute;top:56px;left:30px;display:none;flex-direction:column;background:var(--bg);padding:6px 0 14px}
+header.menu-open .menu{display:flex}
+.menu a{font-size:14px;color:var(--mute);line-height:22px;padding:0;text-transform:uppercase}
+.menu a:hover,.menu a.on{color:var(--ink)}
+.cats{display:flex;justify-content:space-between;max-width:840px;margin:0 auto;width:100%}
+.cats a{font-size:13px;color:var(--ink2);text-transform:uppercase;padding:12px 6px}
+.cats a:hover{color:var(--mute)}.cats a.on{text-decoration:underline;text-underline-offset:5px}
+.search{display:flex;align-items:center;gap:8px;justify-self:end;width:170px}
+.search svg{flex:none}
+.search input{border:0;background:none;font-size:13px;text-transform:uppercase;width:100%;padding:10px 0;color:var(--ink)}
+.search input::placeholder{color:var(--mute)}
+.search input:focus{outline:none}
 
 /* views */
 .view{display:none}.view.on{display:block}
-.title{font-size:clamp(52px,10vw,132px);font-weight:500;line-height:1;letter-spacing:-.03em;margin:clamp(40px,7vw,96px) 0 clamp(32px,5vw,64px)}
 
-/* home hero */
-.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);align-items:end;padding:clamp(24px,4vw,48px) 0 clamp(48px,6vw,88px)}
-.hero h1{font-size:clamp(44px,6.4vw,96px);font-weight:500;line-height:1;letter-spacing:-.03em;margin:0 0 24px}
-.hero p{font-size:clamp(17px,1.5vw,20px);max-width:30em;margin:0 0 28px}
-.hero .facts{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:14px;margin-bottom:32px}
-.hero .facts b{display:block;font-weight:500}
-.hero figure{margin:0;position:relative}
-.hero figure img{width:100%;aspect-ratio:4/4.4;object-fit:cover}
-.hero figcaption{display:flex;justify-content:space-between;gap:16px;margin-top:10px;font-size:13px;color:var(--mute)}
-.hero figcaption a{color:var(--ink)}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 22px;border:1px solid var(--ink);font-size:14px;font-weight:500;cursor:pointer;background:none}
-.btn.solid{background:var(--ink);color:var(--bg)}
-.btn:hover{border-color:var(--acc)}.btn.solid:hover{background:var(--acc);border-color:var(--acc);color:#fff}
+/* index */
+.idx{width:min(720px,100% - 60px);margin:28px auto 0}
+.item{display:grid;grid-template-columns:minmax(0,236px) minmax(0,434px);gap:33px;margin-bottom:28px;justify-content:center}
+.item .side{display:flex;flex-direction:column;align-items:flex-end;text-align:right;padding-top:0}
+.ico{width:38px;height:38px;background:#000;color:#fff;display:grid;place-items:center;margin-bottom:22px}
+.ico svg{width:26px;height:26px}
+.item h3{font-size:14px;font-weight:400;margin:0;line-height:1.35}
+.item .loc{font-size:11px;color:var(--mute);text-transform:uppercase;margin-top:6px}
+.item .pic{overflow:hidden}
+.item .pic img{width:100%;transition:opacity .25s}
+.item:hover .pic img{opacity:.9}
+.item:hover h3{text-decoration:underline;text-underline-offset:3px}
+.noimg{display:grid;place-items:center;aspect-ratio:16/9;background:var(--soft);color:var(--mute);font-size:11px;text-transform:uppercase}
+.none{text-align:center;color:var(--mute);padding:80px 0;text-transform:uppercase;font-size:12px}
 
-/* index list */
-.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-top:1px solid var(--ink);padding-top:14px;margin-bottom:40px}
-.sec-head h2{font-size:clamp(26px,3vw,40px);font-weight:500;letter-spacing:-.02em;margin:0}
-.sec-head a{font-size:14px;color:var(--mute)}.sec-head a:hover{color:var(--ink)}
-.row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,3vw,40px);padding-bottom:clamp(40px,5vw,72px)}
-.row .meta{text-align:right;padding-top:4px}
-.row .meta h3{font-size:clamp(20px,2vw,26px);font-weight:500;margin:0 0 4px;letter-spacing:-.01em}
-.row .meta .label{margin:0}
-.row .meta .type{margin-top:18px;font-size:14px}
-.row .pic{overflow:hidden}
-.row .pic img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .6s ease}
-.row:hover .pic img{transform:scale(1.025)}
-.row:nth-child(even){grid-template-columns:minmax(0,8fr) minmax(0,4fr)}
-.row:nth-child(even) .meta{order:2;text-align:left}
+/* project page */
+.pp{display:grid;grid-template-columns:minmax(0,160px) minmax(0,1fr) minmax(0,300px);gap:44px;padding:32px 30px 0;align-items:start}
+.pp .data{text-align:right;display:flex;flex-direction:column;align-items:flex-end;position:sticky;top:96px}
+.pp .ico{width:50px;height:50px;margin-bottom:28px}.pp .ico svg{width:34px;height:34px}
+.pp h1{font-size:17px;font-weight:400;margin:0 0 6px;line-height:1.3}
+.pp .data .loc{font-size:14px;color:var(--mute);text-transform:uppercase;margin:0 0 50px}
+.pp dl{margin:0;display:grid;gap:18px}
+.pp dt{font-size:11px;color:var(--mute);text-transform:uppercase}
+.pp dd{margin:2px 0 0;font-size:14px;text-transform:uppercase}
+.share{margin-top:60px}
+.share .mute{font-size:11px;text-transform:uppercase;display:block;margin-bottom:6px}
+.share div{display:flex;gap:6px;justify-content:flex-end}
+.share a{width:24px;height:24px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:10px;font-weight:500}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal img{flex:none;height:min(72vh,690px);width:auto;max-width:none;scroll-snap-align:start}
+.galnav{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:12px;color:var(--mute)}
+.galnav button{background:none;border:0;cursor:pointer;min-width:44px;min-height:44px;font-size:12px;text-transform:uppercase;color:var(--ink)}
+.galnav button:disabled{color:var(--mute);cursor:default}
+.pp .text p{margin:0 0 18px;font-size:14px;line-height:1.6}
+.next{display:flex;justify-content:space-between;padding:60px 30px 0;font-size:12px;text-transform:uppercase}
+.next span{color:var(--mute);display:block}
+.next a:last-child{text-align:right}
 
-/* list table */
-.list{border-top:1px solid var(--line);margin-bottom:clamp(56px,7vw,96px)}
-.li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,3fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:16px}
-.li span:nth-child(n+2){color:var(--mute);font-size:14px;align-self:center}
+/* pages */
+.page{max-width:1180px;margin:0 auto;padding:60px 30px 0}
+.big{font-size:clamp(56px,8.5vw,100px);font-weight:400;line-height:1;margin:0 0 80px;text-transform:uppercase;letter-spacing:-.01em}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 80px}
+.two p{margin:0 0 20px;font-size:15px;line-height:1.45}
+.sign{margin-top:8px}
+.wide{margin:80px 0 0}
+.wide img{width:100%;aspect-ratio:21/8;object-fit:cover}
+.sub{font-size:12px;color:var(--mute);text-transform:uppercase;margin:90px 0 24px}
+.rows div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:16px;padding:8px 0;font-size:16px}
+.rows span{color:var(--mute);font-size:12px;text-transform:uppercase;align-self:center}
+.rows span:last-child{text-align:right}
+.offices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:20px}
+.offices img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.offices p{margin:16px 0 0;font-size:13px;text-transform:uppercase;display:flex;gap:8px;align-items:center}
+.offices p::before{content:"";width:8px;height:8px;background:var(--ink)}
 
-/* band */
-.band{background:var(--ink);color:var(--bg);padding:clamp(48px,7vw,96px) 0;margin-top:clamp(40px,6vw,80px)}
-.band .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:end}
-.band h2{font-size:clamp(32px,4.6vw,64px);font-weight:500;line-height:1.05;letter-spacing:-.03em;margin:0}
-.band p{margin:0 0 20px;opacity:.75}
-.band .btn{border-color:var(--bg);color:var(--bg)}
-.band .btn.solid{background:var(--bg);color:var(--ink)}
-.band .btn.solid:hover{background:var(--acc);border-color:var(--acc);color:#fff}
-
-/* projects grid */
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px}
-.filters button{min-height:44px;padding:0 18px;border:1px solid var(--line);background:none;cursor:pointer;font-size:14px}
-.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px clamp(16px,2vw,28px);margin-bottom:clamp(56px,7vw,96px)}
-.card img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:opacity .3s}
-.card:hover img{opacity:.85}
-.card h3{font-size:18px;font-weight:500;margin:14px 0 2px}
-.card p{margin:0}
-.empty{color:var(--mute);padding:24px 0}
-
-/* project detail */
-.pd{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:clamp(24px,4vw,56px);padding:clamp(32px,5vw,64px) 0}
-.pd aside{position:sticky;top:96px;align-self:start}
-.pd h1{font-size:clamp(32px,3.6vw,48px);font-weight:500;line-height:1.05;letter-spacing:-.02em;margin:0 0 6px}
-.pd dl{margin:32px 0;display:grid;gap:16px}
-.pd dt{font-size:13px;color:var(--mute)}
-.pd dd{margin:2px 0 0;font-size:15px}
-.pd .text p{font-size:17px;max-width:38em;margin:0 0 16px}
-.pd .text{margin:0 0 40px}
-.gal{display:grid;gap:clamp(12px,1.5vw,20px)}
-.gal img{width:100%}
-.pager{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--ink);padding:18px 0 72px;font-size:15px}
-.pager a span{display:block;font-size:13px;color:var(--mute)}
-.pager a:last-child{text-align:right}
-
-/* about */
-.about-top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);margin-bottom:clamp(56px,7vw,96px)}
-.about-top img{width:100%;aspect-ratio:4/5;object-fit:cover}
-.about-top .lead{font-size:clamp(20px,2vw,26px);line-height:1.4;margin:0 0 24px;letter-spacing:-.01em}
-.about-top p{max-width:36em}
-.specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:32px 0 0}
-.specs div{background:var(--bg);padding:20px}
-.specs b{display:block;font-size:40px;font-weight:500;line-height:1;letter-spacing:-.02em;margin-bottom:8px}
-.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,64px);margin-bottom:clamp(56px,7vw,96px)}
-.cv{border-top:1px solid var(--line)}
-.cv div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:16px 0;border-bottom:1px solid var(--line)}
-.cv b{font-weight:500}
-.cv span{color:var(--mute);font-size:14px}
-.cv em{font-style:normal;font-size:14px;grid-row:1/3;grid-column:2;text-align:right;color:var(--mute)}
-.tl{margin:8px 0 0;height:4px;background:var(--soft);grid-column:1/-1;position:relative}
-.tl i{position:absolute;top:0;bottom:0;background:var(--ink)}
-.tl i.now{background:var(--acc)}
-
-/* contact */
-.contact{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);margin-bottom:clamp(56px,7vw,96px)}
-.info{display:grid;gap:28px;align-content:start}
-.info .v{font-size:18px;line-height:1.5}
-.info .v a{border-bottom:1px solid var(--line)}
-.info .v a:hover{border-color:var(--acc)}
-.avail{display:inline-flex;align-items:center;gap:8px;font-size:14px}
-.avail::before{content:"";width:8px;height:8px;border-radius:50%;background:#22a45d}
-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-form label{display:grid;gap:6px;font-size:13px;color:var(--mute)}
-form .full{grid-column:1/-1}
-input,textarea{font:inherit;font-size:16px;color:var(--ink);background:none;border:0;border-bottom:1px solid var(--ink);padding:10px 0;border-radius:0}
-textarea{min-height:120px;resize:vertical}
-input:focus,textarea:focus{outline:none;border-color:var(--acc)}
-.note{font-size:13px;color:var(--mute);grid-column:1/-1;margin:0}
+/* contact form */
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 40px;max-width:760px}
+label{display:grid;gap:4px;font-size:11px;color:var(--mute);text-transform:uppercase}
+.full{grid-column:1/-1}
+input:not(#q),textarea{border:0;border-bottom:1px solid var(--ink);background:none;padding:10px 0;font-size:16px;border-radius:0}
+textarea{min-height:110px;resize:vertical}
+input:not(#q):focus,textarea:focus{outline:none;border-color:var(--mute)}
+.send{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-size:13px;text-transform:uppercase;border-bottom:1px solid var(--ink)}
+.note{font-size:12px;color:var(--mute);margin:0}
 
 /* footer */
-footer{border-top:1px solid var(--line);padding:40px 0 56px;font-size:14px}
-footer .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
-footer h4{font-size:13px;font-weight:400;color:var(--mute);margin:0 0 10px}
-footer p{margin:0}
-footer a:hover{color:var(--acc)}
-.copy{grid-column:1/-1;color:var(--mute);font-size:13px;margin-top:24px}
+footer{padding:110px 30px 30px}
+.fcols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:1000px;margin:0 auto;gap:0 28px}
+.fcols button{background:none;border:0;padding:12px 0;cursor:pointer;font-size:13px;color:var(--mute);text-transform:uppercase;display:flex;gap:12px;min-height:44px;align-items:center}
+.fcols button:hover{color:var(--ink)}
+.fcols .body{display:none;padding:22px 0 10px}
+.fcols .open .body{display:block}
+.fcols .open button span{display:inline-block;transform:rotate(45deg)}
+.body p{margin:0 0 22px;font-size:13px}
+.body .row2 span{display:block;color:var(--mute);font-size:11px;margin-bottom:2px}.body a{overflow-wrap:anywhere}
+.body u{text-underline-offset:3px}
+.body .ext::after{content:" ↗"}
+.top{display:block;margin:150px auto 0;background:none;border:0;cursor:pointer;font-size:13px;text-transform:uppercase;min-height:44px;color:var(--ink)}
+.copy{text-align:center;font-size:11px;color:var(--mute);margin-top:18px;text-transform:uppercase}
 
-@media(max-width:900px){
-  nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--bg);flex-direction:column;gap:0;padding:8px clamp(16px,3vw,40px) 20px;border-bottom:1px solid var(--line)}
-  nav.open{display:flex}
-  nav a{padding:14px 0;font-size:20px;color:var(--ink)}
-  .menu{display:block}
-  .hero,.about-top,.contact,.band .wrap,.pd{grid-template-columns:minmax(0,1fr)}
-  .hero figure{order:-1}
-  .hero figure img{aspect-ratio:4/3.6}
-  .row,.row:nth-child(even){grid-template-columns:minmax(0,1fr);gap:14px}
-  .row .meta,.row:nth-child(even) .meta{order:2;text-align:left;padding:0}
-  .row .meta .type{margin-top:6px}
-  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .pd aside{position:static}
-  .cols{grid-template-columns:minmax(0,1fr)}
-  footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:980px){
+  header{grid-template-columns:auto minmax(0,1fr);padding:0 16px;height:auto;row-gap:0}
+  .cats{grid-column:1/-1;order:3;overflow-x:auto;justify-content:flex-start;gap:18px;padding-bottom:4px;scrollbar-width:none}
+  .cats a{flex:none;padding:10px 0}
+  .search{width:150px;height:56px}
+  .menu{left:0;right:0;top:56px;padding:6px 16px 18px;border-bottom:1px solid var(--line);z-index:5}
+  .menu a{font-size:20px;line-height:44px;color:var(--ink)}
+  .home{height:56px}
+  .mark{display:none}.burger{display:flex}
+  .item{grid-template-columns:minmax(0,1fr);gap:12px;margin-bottom:44px}
+  .item .pic{order:-1}
+  .item .side{flex-direction:row;align-items:flex-start;text-align:left;gap:14px}
+  .item .ico{margin:0;flex:none}
+  .idx{width:auto;margin:16px 16px 0}
+  .pp{grid-template-columns:minmax(0,1fr);gap:28px;padding:20px 16px 0}
+  .pp .data{position:static;align-items:flex-start;text-align:left}
+  .pp .data .loc{margin-bottom:24px}
+  .pp dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .share{margin-top:28px}.share div{justify-content:flex-start}
+  .gal img{height:min(60vh,420px)}
+  .next{padding:40px 16px 0}
+  .page{padding:36px 16px 0}
+  .big{margin-bottom:44px}
+  .two{grid-template-columns:minmax(0,1fr)}
+  .offices{grid-template-columns:minmax(0,1fr)}
+  .fcols{grid-template-columns:repeat(2,minmax(0,1fr))}
+  footer{padding:70px 16px 24px}
 }
 @media(max-width:560px){
-  .grid{grid-template-columns:minmax(0,1fr)}
-  .li{grid-template-columns:minmax(0,1fr) auto}.li span:nth-child(3){display:none}
   form{grid-template-columns:minmax(0,1fr)}
-  .specs{grid-template-columns:minmax(0,1fr)}.specs b{font-size:28px}
-  .logo small{display:none}
+  .rows div{grid-template-columns:minmax(0,1fr) auto}.rows span:nth-child(2){display:none}
+  .fcols{grid-template-columns:minmax(0,1fr)}
 }
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <header id="hdr">
-  <div class="wrap bar">
-    <a class="logo" href="#" aria-label="Tanvir Al Shams, home"><span class="mark">TS</span><span>Ar. Tanvir Al Shams<small>IN LINE Architects BD</small></span></a>
-    <nav id="nav">
-      <a href="#projects" data-v="projects">Projects</a>
+  <div class="home">
+    <a href="#" aria-label="Tanvir Al Shams, home"><svg class="mark" viewBox="0 0 42 21" aria-hidden="true"><rect x="0" y="0" width="12" height="4" fill="currentColor"/><rect x="4" y="0" width="4" height="21" fill="currentColor"/><path fill-rule="evenodd" d="M15 21V0h12v21h-4v-7h-4v7zM19 4v6h4V4z" fill="currentColor"/><path d="M30 0h12v4h-8v4.5h8V21H30v-4h8v-4.5h-8z" fill="currentColor"/></svg></a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="#" data-v="home">Projects</a>
       <a href="#about" data-v="about">About</a>
+      <a href="#experience" data-v="experience">Experience</a>
+      <a href="#studio" data-v="studio">Studio</a>
       <a href="#contact" data-v="contact">Contact</a>
     </nav>
-    <button class="menu" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
   </div>
+  <nav class="cats" id="cats" aria-label="Project types"></nav>
+  <label class="search" aria-label="Search projects">
+    <svg width="13" height="13" viewBox="0 0 13 13" aria-hidden="true"><circle cx="7.5" cy="5.5" r="4.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M4.3 8.7 1 12" stroke="currentColor" stroke-width="1.3"/></svg>
+    <input id="q" type="search" autocomplete="off" placeholder="Dhaka">
+  </label>
 </header>
 
 <main>
-  <!-- HOME -->
-  <section class="view" id="v-home">
-    <div class="wrap">
-      <div class="hero">
-        <div>
-          <h1>Ar. Tanvir Al&nbsp;Shams</h1>
-          <p>Principal architect of IN LINE Architects BD in Dhaka, designing functional, sustainable and aesthetically compelling buildings from concept to completion.</p>
-          <div class="facts">
-            <div><b>9 years</b><span class="label">in practice, since 2017</span></div>
-            <div><b>19 projects</b><span class="label">residential, resorts, interiors</span></div>
-            <div><b>Dhaka</b><span class="label">Bangladesh</span></div>
-          </div>
-          <div class="btns">
-            <a class="btn solid" href="#projects">View projects</a>
-            <a class="btn" href="#contact">Start a project</a>
-          </div>
-        </div>
-        <figure>
-          <a href="#p-dreamway-lucentia"><img src="img/dreamway-lucentia-2.jpg" width="1170" height="1116" alt="Dreamway Lucentia, a high-rise residential tower with planted balconies"></a>
-          <figcaption><a href="#p-dreamway-lucentia">Dreamway Lucentia</a><span>High-rise residential, Dhaka</span></figcaption>
-        </figure>
-      </div>
+  <section class="view" id="v-home"><div class="idx" id="idx"></div></section>
+  <section class="view" id="v-project"><div id="pp"></div></section>
 
-      <div class="sec-head"><h2>Selected projects</h2><a href="#projects">All projects</a></div>
-      <div id="index"></div>
-
-      <div class="sec-head"><h2>More projects</h2><a href="https://www.behance.net/tanvirshams1" target="_blank" rel="noopener">See all on Behance</a></div>
-      <div class="list" id="more-home"></div>
-    </div>
-    <div class="band">
-      <div class="wrap">
-        <h2>Planning a home, resort or apartment building?</h2>
-        <div>
-          <p>Send a message on WhatsApp or by email. I am available for freelance commissions across Bangladesh.</p>
-          <div class="btns"><a class="btn solid" href="#contact">Contact</a><a class="btn" href="#about">About me</a></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section class="view" id="v-projects">
-    <div class="wrap">
-      <h1 class="title">Projects</h1>
-      <div class="filters" id="filters" role="group" aria-label="Filter projects by type"></div>
-      <div class="grid" id="grid"></div>
-      <div class="sec-head"><h2>Also designed</h2><a href="https://www.behance.net/tanvirshams1/projects" target="_blank" rel="noopener">Behance</a></div>
-      <div class="list" id="more-all"></div>
-    </div>
-  </section>
-
-  <!-- PROJECT DETAIL -->
-  <section class="view" id="v-project">
-    <div class="wrap" id="pd"></div>
-  </section>
-
-  <!-- ABOUT -->
   <section class="view" id="v-about">
-    <div class="wrap">
-      <h1 class="title">About</h1>
-      <div class="about-top">
-        <img src="img/itqaan-musafir-mazil-jolshiri-0.jpg" width="1240" height="1240" alt="ITQAAN Musafir Mazil at dusk, a brick and glass apartment building" loading="lazy">
+    <div class="page">
+      <h1 class="big">About</h1>
+      <div class="two">
         <div>
-          <p class="lead">I am a passionate lead architect with experience in design development, construction documentation and project coordination.</p>
-          <p>I specialize in transforming concepts into functional, sustainable and aesthetically compelling architectural solutions. I enjoy working collaboratively with multidisciplinary teams and managing projects from concept to completion, ensuring quality, efficiency and client satisfaction. My goal is to create meaningful spaces that respond to both user needs and environmental context.</p>
-          <p>Today I lead IN LINE Architects BD as founder and principal architect, from our studio in Basundhara, Dhaka.</p>
-          <div class="specs">
-            <div><b>Architecture</b><span class="label">Architectural design</span></div>
-            <div><b>Interiors</b><span class="label">Interior design</span></div>
-            <div><b>Buildings</b><span class="label">Building design</span></div>
-          </div>
+          <p>I am a passionate lead architect with experience in design development, construction documentation and project coordination. I specialize in transforming concepts into functional, sustainable and aesthetically compelling architectural solutions.</p>
+          <p>I enjoy working collaboratively with multidisciplinary teams and managing projects from concept to completion, ensuring quality, efficiency and client satisfaction.</p>
+        </div>
+        <div>
+          <p>My goal is to create meaningful spaces that respond to both user needs and environmental context. Since 2017 I have designed residential towers, apartment buildings, resorts, vacation houses and interiors across Bangladesh, and today I lead IN LINE Architects BD from our studio in Basundhara, Dhaka.</p>
+          <p class="sign">Tanvir Al Shams<br>Principal Architect</p>
         </div>
       </div>
-      <div class="cols">
-        <div>
-          <div class="sec-head"><h2>Experience</h2></div>
-          <div class="cv" id="exp"></div>
-        </div>
-        <div>
-          <div class="sec-head"><h2>Credentials</h2></div>
-          <div class="cv" id="cred"></div>
-        </div>
-      </div>
+      <div class="wide"><img src="img/grand-parashad-resort-gazipur-0.jpg" width="1400" height="788" alt="Grand Parashad Resort, Gazipur" loading="lazy"></div>
+      <p class="sub">Specialization</p>
+      <div class="rows" id="spec"></div>
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section class="view" id="v-contact">
-    <div class="wrap">
-      <h1 class="title">Contact</h1>
-      <div class="contact">
-        <div class="info">
-          <div><div class="label">Name</div><div class="v">Tanvir Al Shams<br>Principal Architect, IN LINE Architects BD</div></div>
-          <div><div class="label">Studio</div><div class="v">574/I Basundhara Residential Area<br>Dhaka 1229, Bangladesh</div></div>
-          <div><div class="label">Mobile</div><div class="v"><a href="tel:+8801674136846">+880 1674-136846</a><br><a href="tel:+8801810080906">+880 1810-080906</a></div></div>
-          <div><div class="label">Email</div><div class="v"><a href="mailto:tanvirshams34@gmail.com">tanvirshams34@gmail.com</a><br><a href="mailto:inlinearchitectsbd@gmail.com">inlinearchitectsbd@gmail.com</a></div></div>
-          <div><div class="label">Online</div><div class="v"><a href="https://www.behance.net/tanvirshams1" target="_blank" rel="noopener">Behance</a> &nbsp; <a href="https://www.facebook.com/tanvir.alsams" target="_blank" rel="noopener">Facebook</a></div></div>
-          <span class="avail">Available for freelance</span>
-        </div>
-        <form id="form" novalidate>
-          <label>Name<input id="f-name" name="name" autocomplete="name"></label>
-          <label>Phone<input id="f-phone" name="phone" type="tel" autocomplete="tel"></label>
-          <label>Email<input id="f-email" name="email" type="email" autocomplete="email"></label>
-          <label>Project type<input id="f-type" name="type" placeholder="House, apartment, resort, interior"></label>
-          <label class="full">Message<textarea id="f-msg" name="message"></textarea></label>
-          <div class="full btns"><a class="btn solid" id="send" href="https://wa.me/8801674136846" target="_blank" rel="noopener">Send on WhatsApp</a></div>
-          <p class="note">Opens WhatsApp with your message to +880 1674-136846. Nothing is sent until you press send there.</p>
-        </form>
+  <section class="view" id="v-experience">
+    <div class="page">
+      <h1 class="big">Experience</h1>
+      <p class="sub" style="margin-top:0">Work</p>
+      <div class="rows" id="exp"></div>
+      <p class="sub">Credentials</p>
+      <div class="rows" id="cred"></div>
+    </div>
+  </section>
+
+  <section class="view" id="v-studio">
+    <div class="page">
+      <h1 class="big">Studio</h1>
+      <div class="two">
+        <p>IN LINE Architects BD is an architecture and interior design studio in Basundhara, Dhaka, founded in 2020 by Ar. Tanvir Al Shams. The studio works from first concept to construction documents on homes, apartment buildings, resorts and interiors.</p>
+        <p>The studio is open to new commissions and freelance collaborations across Bangladesh. Send a message on WhatsApp or by email to start a project.</p>
       </div>
+      <div class="offices" id="studio-pics"></div>
+    </div>
+  </section>
+
+  <section class="view" id="v-contact">
+    <div class="page">
+      <h1 class="big">Contact</h1>
+      <div class="two" style="margin-bottom:70px">
+        <p>Tanvir Al Shams<br>Principal Architect, IN LINE Architects BD<br>574/I Basundhara Residential Area<br>Dhaka 1229, Bangladesh</p>
+        <p>Mobile: +880 1674-136846, +880 1810-080906<br>Email: tanvirshams34@gmail.com<br>inlinearchitectsbd@gmail.com<br>Available for freelance</p>
+      </div>
+      <form id="form" novalidate>
+        <label>Name<input id="f-name" name="name" autocomplete="name"></label>
+        <label>Phone<input id="f-phone" name="phone" type="tel" autocomplete="tel"></label>
+        <label>Email<input id="f-email" name="email" type="email" autocomplete="email"></label>
+        <label>Project type<input id="f-type" name="type"></label>
+        <label class="full">Message<textarea id="f-msg" name="message"></textarea></label>
+        <div class="full"><a class="send" id="send" href="https://wa.me/8801674136846" target="_blank" rel="noopener">Send on WhatsApp ↗</a></div>
+        <p class="note full">Opens WhatsApp with your message to +880 1674-136846. Nothing is sent until you press send there.</p>
+      </form>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">
-    <div><h4>Studio</h4><p>IN LINE Architects BD<br>574/I Basundhara R/A<br>Dhaka 1229, Bangladesh</p></div>
-    <div><h4>Mobile</h4><p><a href="tel:+8801674136846">+880 1674-136846</a><br><a href="tel:+8801810080906">+880 1810-080906</a></p></div>
-    <div><h4>Email</h4><p><a href="mailto:tanvirshams34@gmail.com">tanvirshams34@gmail.com</a><br><a href="mailto:inlinearchitectsbd@gmail.com">inlinearchitectsbd@gmail.com</a></p></div>
-    <div><h4>Follow</h4><p><a href="https://www.behance.net/tanvirshams1" target="_blank" rel="noopener">Behance</a><br><a href="https://www.facebook.com/tanvir.alsams" target="_blank" rel="noopener">Facebook</a></p></div>
-    <p class="copy">© Ar. Tanvir Al Shams. All rights reserved.</p>
+  <div class="fcols" id="fcols">
+    <div><button type="button" aria-expanded="false">Email <span>+</span></button>
+      <div class="body">
+        <p class="row2"><span class="up">New projects</span><a href="mailto:inlinearchitectsbd@gmail.com"><u>inlinearchitectsbd@gmail.com</u></a></p>
+        <p class="row2"><span class="up">Tanvir</span><a href="mailto:tanvirshams34@gmail.com"><u>tanvirshams34@gmail.com</u></a></p>
+      </div></div>
+    <div><button type="button" aria-expanded="false">Office <span>+</span></button>
+      <div class="body">
+        <p class="up">IN LINE Architects BD</p>
+        <p class="up">574/I Basundhara<br>Residential Area<br>Dhaka 1229<br>Bangladesh</p>
+      </div></div>
+    <div><button type="button" aria-expanded="false">Phone <span>+</span></button>
+      <div class="body">
+        <p><a href="tel:+8801674136846"><u>+880 1674-136846</u></a></p>
+        <p><a href="tel:+8801810080906"><u>+880 1810-080906</u></a></p>
+      </div></div>
+    <div><button type="button" aria-expanded="false">Social <span>+</span></button>
+      <div class="body">
+        <p><a class="up ext" href="https://www.behance.net/tanvirshams1" target="_blank" rel="noopener"><u>Behance</u></a></p>
+        <p><a class="up ext" href="https://www.facebook.com/tanvir.alsams" target="_blank" rel="noopener"><u>Facebook</u></a></p>
+        <p><a class="up ext" href="https://wa.me/8801674136846" target="_blank" rel="noopener"><u>WhatsApp</u></a></p>
+      </div></div>
   </div>
+  <button class="top" id="top" type="button">Back to top</button>
+  <p class="copy">© Ar. Tanvir Al Shams. All rights reserved.</p>
 </footer>
 
 <script src="data.js"></script>
@@ -321,109 +281,134 @@ footer a:hover{color:var(--acc)}
 const P = window.PROJECTS || [], MORE = window.MORE || [];
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const img = (f, alt, lazy = true) => `<img src="${esc(f[0])}" width="${f[1]}" height="${f[2]}" alt="${esc(alt)}"${lazy ? ' loading="lazy"' : ''}>`;
 
-// home index
-$('index').innerHTML = P.slice(0, 6).map(p => `
-  <a class="row" href="#p-${p.slug}">
-    <div class="meta"><h3>${esc(p.name)}</h3><p class="label">${esc(p.loc)}</p><p class="type">${esc(p.type)}</p></div>
-    <div class="pic">${img(p.imgs[0], p.name)}</div>
-  </a>`).join('');
+const CATS = [['residential','Residential'],['resorts','Resort'],['vacation-houses','Vacation house'],['interiors','Interior'],['mixed-use','Mixed use']];
+const catLabel = { residential: 'Residential', resorts: 'Resorts', 'vacation-houses': 'Vacation houses', interiors: 'Interiors', 'mixed-use': 'Mixed use' };
+$('cats').innerHTML = CATS.map(([k]) => `<a href="#${k}" data-c="${k}">${catLabel[k]}</a>`).join('');
 
-const moreRows = list => list.map(m => `<div class="li"><span>${esc(m.name)}</span><span>${esc(m.loc)}</span><span>${esc(m.cat)}</span></div>`).join('');
-const restAsList = P.slice(6).map(p => ({ name: p.name, loc: p.loc, cat: p.type, slug: p.slug }));
-$('more-home').innerHTML = restAsList.map(m => `<a class="li" href="#p-${m.slug}"><span>${esc(m.name)}</span><span>${esc(m.loc)}</span><span>${esc(m.cat)}</span></a>`).join('') + moreRows(MORE);
-$('more-all').innerHTML = moreRows(MORE);
-
-// projects grid + filters
-const cats = ['All', ...new Set(P.map(p => p.cat))];
-let cat = 'All';
-const drawGrid = () => {
-  const list = P.filter(p => cat === 'All' || p.cat === cat);
-  $('grid').innerHTML = list.length ? list.map(p => `
-    <a class="card" href="#p-${p.slug}">${img(p.imgs[0], p.name)}<h3>${esc(p.name)}</h3><p class="label">${esc(p.loc)} · ${esc(p.type)}</p></a>`).join('')
-    : '<p class="empty">No projects in this group yet.</p>';
-  $('filters').innerHTML = cats.map(c => `<button type="button" data-c="${esc(c)}" aria-pressed="${c === cat}">${esc(c)}</button>`).join('');
+// pictograms: one simple drawing per kind of building, varied per project
+const glyph = (p, i) => {
+  const t = (p.type || p.cat || '').toLowerCase(), w = 'fill="none" stroke="#fff" stroke-width="1.6"';
+  if (/resort/.test(t)) return `<svg viewBox="0 0 26 26" aria-hidden="true"><path d="M2 13 13 6l11 7" ${w}/><path d="M5 12v9h16v-9" ${w}/><path d="M2 23h22" ${w}/><circle cx="${8 + i % 3 * 5}" cy="17" r="1.6" fill="#fff"/></svg>`;
+  if (/vacation|house/.test(t)) return `<svg viewBox="0 0 26 26" aria-hidden="true"><path d="M3 12 13 4l10 8" ${w}/><path d="M6 10v12h14V10" ${w}/><path d="M11 22v-6h4v6" ${w}/></svg>`;
+  if (/interior/.test(t)) return `<svg viewBox="0 0 26 26" aria-hidden="true"><path d="M4 4h18v18H4z" ${w}/><path d="M8 16h10v3M8 16v3M10 16v-4h6v4" ${w}/></svg>`;
+  if (/mixed/.test(t)) return `<svg viewBox="0 0 26 26" aria-hidden="true"><path d="M4 22V9h7v13M11 22V4h11v18M2 22h22" ${w}/><path d="M14 8h5M14 12h5M14 16h5" ${w}/></svg>`;
+  const floors = 4 + i % 4, top = 22 - floors * 4;
+  let lines = ''; for (let f = 1; f < floors; f++) lines += `M8 ${top + f * 4}h10`;
+  return `<svg viewBox="0 0 26 26" aria-hidden="true"><path d="M8 22V${top}h10v${22 - top}" ${w}/><path d="${lines}" ${w} stroke-width="1"/><path d="M3 22h20" ${w}/>${i % 2 ? `<circle cx="20.5" cy="${top + 2}" r="1.8" fill="#fff"/>` : ''}</svg>`;
 };
-$('filters').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; cat = b.dataset.c; drawGrid(); });
-drawGrid();
+const catKey = c => (CATS.find(x => x[1] === c) || [''])[0];
+const ITEMS = [
+  ...P.map((p, i) => ({ ...p, key: catKey(p.cat), i })),
+  ...MORE.map((m, j) => ({ ...m, type: m.cat, key: catKey(m.cat), i: P.length + j, imgs: [] }))
+];
 
-// project detail
+// index
+let cat = '', q = '';
+const drawIndex = () => {
+  const s = q.trim().toLowerCase();
+  const list = ITEMS.filter(p => (!cat || p.key === cat) && (!s || [p.name, p.loc, p.type, p.cat].join(' ').toLowerCase().includes(s)));
+  $('idx').innerHTML = list.length ? list.map(p => {
+    const href = p.slug ? `#p-${p.slug}` : 'https://www.behance.net/tanvirshams1';
+    const ext = p.slug ? '' : ' target="_blank" rel="noopener"';
+    const pic = p.imgs.length ? `<img src="${esc(p.imgs[0][0])}" width="${p.imgs[0][1]}" height="${p.imgs[0][2]}" alt="${esc(p.name)}" loading="lazy">` : `<div class="noimg">Images on Behance ↗</div>`;
+    return `<a class="item" href="${href}"${ext}><div class="side"><div class="ico">${glyph(p, p.i)}</div><div><h3>${esc(p.name)}</h3><div class="loc">${esc(p.loc)}</div></div></div><div class="pic">${pic}</div></a>`;
+  }).join('') : '<p class="none">No projects found</p>';
+};
+
+// project page
 const drawProject = slug => {
   const i = P.findIndex(p => p.slug === slug);
   if (i < 0) return false;
   const p = P[i], prev = P[(i - 1 + P.length) % P.length], next = P[(i + 1) % P.length];
-  const rows = [['Location', p.loc], ['Client', p.client], ['Typology', p.type], ['Published', p.year], ['Architect', 'Ar. Tanvir Al Shams']].filter(r => r[1]);
-  $('pd').innerHTML = `
-    <div class="pd">
-      <aside>
+  const rows = [['Year', p.year], ['Client', p.client], ['Typology', p.type], ['Architect', 'Ar. Tanvir Al Shams'], ['Studio', 'IN LINE Architects BD']].filter(r => r[1]);
+  const url = encodeURIComponent(p.behance);
+  $('pp').innerHTML = `
+    <div class="pp">
+      <div class="data">
+        <div class="ico">${glyph(p, i)}</div>
         <h1>${esc(p.name)}</h1>
-        <p class="label">${esc(p.loc)}</p>
+        <p class="loc">${esc(p.loc)}</p>
         <dl>${rows.map(r => `<div><dt>${r[0]}</dt><dd>${esc(r[1])}</dd></div>`).join('')}</dl>
-        <div class="btns"><a class="btn" href="${esc(p.behance)}" target="_blank" rel="noopener">View on Behance</a></div>
-      </aside>
-      <div>
-        <div class="text">${p.text.map(t => `<p>${esc(t)}</p>`).join('')}</div>
-        <div class="gal">${p.imgs.map((f, k) => img(f, `${p.name}, image ${k + 1}`, k > 0)).join('')}</div>
+        <div class="share"><span class="mute">Share</span><div>
+          <a href="https://www.facebook.com/sharer/sharer.php?u=${url}" target="_blank" rel="noopener" aria-label="Share on Facebook">f</a>
+          <a href="https://www.linkedin.com/sharing/share-offsite/?url=${url}" target="_blank" rel="noopener" aria-label="Share on LinkedIn">in</a>
+          <a href="https://wa.me/?text=${encodeURIComponent(p.name + ' by Ar. Tanvir Al Shams ' + p.behance)}" target="_blank" rel="noopener" aria-label="Share on WhatsApp">wa</a>
+          <a href="${esc(p.behance)}" target="_blank" rel="noopener" aria-label="View on Behance">Bē</a>
+        </div></div>
       </div>
+      <div>
+        <div class="gal" id="gal" tabindex="0" aria-label="${esc(p.name)} images">${p.imgs.map((f, k) => `<img src="${esc(f[0])}" width="${f[1]}" height="${f[2]}" style="aspect-ratio:${f[1]}/${f[2]}" alt="${esc(p.name)}, image ${k + 1}"${k ? ' loading="lazy"' : ''}>`).join('')}</div>
+        ${p.imgs.length > 1 ? `<div class="galnav"><button type="button" id="gprev">Previous</button><span id="gcount">1 / ${p.imgs.length}</span><button type="button" id="gnext">Next</button></div>` : ''}
+      </div>
+      <div class="text">${p.text.map(t => `<p>${esc(t)}</p>`).join('')}</div>
     </div>
-    <div class="pager">
-      <a href="#p-${prev.slug}"><span>Previous</span>${esc(prev.name)}</a>
-      <a href="#p-${next.slug}"><span>Next</span>${esc(next.name)}</a>
-    </div>`;
+    <div class="next"><a href="#p-${prev.slug}"><span>Previous</span>${esc(prev.name)}</a><a href="#p-${next.slug}"><span>Next</span>${esc(next.name)}</a></div>`;
   document.title = `${p.name} | Ar Tanvir Al Shams`;
+  const gal = $('gal'), imgs = [...gal.children];
+  const cur = () => { const g = gal.getBoundingClientRect().left; let k = 0; imgs.forEach((im, j) => { if (im.getBoundingClientRect().left - g <= 4) k = j; }); return k; };
+  const go = k => { const im = imgs[Math.max(0, Math.min(imgs.length - 1, k))]; gal.scrollBy({ left: im.getBoundingClientRect().left - gal.getBoundingClientRect().left, behavior: 'smooth' }); };
+  const upd = () => { if (!$('gcount')) return; const k = cur(); $('gcount').textContent = `${k + 1} / ${imgs.length}`; $('gprev').disabled = k === 0; $('gnext').disabled = gal.scrollLeft + gal.clientWidth >= gal.scrollWidth - 4; };
+  if ($('gprev')) { $('gprev').onclick = () => go(cur() - 1); $('gnext').onclick = () => go(cur() + 1); gal.addEventListener('scroll', upd, { passive: true }); imgs.forEach(im => im.addEventListener('load', upd)); requestAnimationFrame(upd); }
+  gal.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(cur() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur() - 1); } });
   return true;
 };
 
-// about
-const exp = [
-  ['IN LINE Architects BD', 'Founder & Principal Architect', '2020 – Present', 2020, 2027],
-  ['Dreamway Holdings Ltd', 'Lead Architect', '2024 – 2026', 2024, 2026],
-  ['Arch Lab', 'Design Architect', '2019 – 2020', 2019, 2020],
-  ['Architects and Associates', 'Design Assistant', '2018 – 2019', 2018, 2019],
-  ['Volume Zeero Bangladesh', 'Junior Architect', '2017', 2017, 2018]
-];
-const y0 = 2017, y1 = 2027, pct = y => (y - y0) / (y1 - y0) * 100;
-$('exp').innerHTML = exp.map(e => `<div><b>${esc(e[0])}</b><em>${esc(e[2])}</em><span>${esc(e[1])}</span>
-  <div class="tl" aria-hidden="true"><i class="${e[4] > 2026 ? 'now' : ''}" style="left:${pct(e[3])}%;width:${pct(e[4]) - pct(e[3])}%"></i></div></div>`).join('');
-const cred = [
-  ['B.Sc. in Architecture', 'State University of Bangladesh', 'Education'],
-  ['MIAB', 'Member, Institute of Architects Bangladesh', 'Membership'],
-  ['Best Innovative Idea', 'Dreamway Holdings Ltd', 'Award, 2026'],
-  ['Software', 'AutoCAD, SketchUp, 3ds Max, Photoshop', 'Skills'],
-  ['Languages', 'Bangla (native), English (conversational)', 'Languages']
-];
-$('cred').innerHTML = cred.map(c => `<div><b>${esc(c[0])}</b><em>${esc(c[2])}</em><span>${esc(c[1])}</span></div>`).join('');
+// about, experience, studio
+$('spec').innerHTML = [['Architectural design', 'Residential, resorts, vacation houses', 'Since 2017'], ['Interior design', 'Homes, offices, lobbies', 'Since 2017'], ['Building design', 'Concept to construction documents', 'Since 2017']]
+  .map(r => `<div>${esc(r[0])}<span>${esc(r[1])}</span><span>${esc(r[2])}</span></div>`).join('');
+$('exp').innerHTML = [['IN LINE Architects BD', 'Founder & Principal Architect', '2020 – Present'], ['Dreamway Holdings Ltd', 'Lead Architect', '2024 – 2026'], ['Arch Lab', 'Design Architect', '2019 – 2020'], ['Architects and Associates', 'Design Assistant', '2018 – 2019'], ['Volume Zeero Bangladesh', 'Junior Architect', '2017']]
+  .map(r => `<div>${esc(r[0])}<span>${esc(r[1])}</span><span>${esc(r[2])}</span></div>`).join('');
+$('cred').innerHTML = [['B.Sc. in Architecture', 'State University of Bangladesh', 'Education'], ['MIAB', 'Institute of Architects Bangladesh', 'Membership'], ['Best Innovative Idea', 'Dreamway Holdings Ltd', 'Award, 2026'], ['Software', 'AutoCAD, SketchUp, 3ds Max, Photoshop', 'Skills'], ['Languages', 'Bangla, English', 'Languages']]
+  .map(r => `<div>${esc(r[0])}<span>${esc(r[1])}</span><span>${esc(r[2])}</span></div>`).join('');
+$('studio-pics').innerHTML = [['img/dreamway-lucentia-5-1.jpg', 1170, 725, 'Residential lobby'], ['img/dreamway-courtyeard-2.jpg', 1170, 1464, 'Courtyard towers'], ['img/sahin-resort-jessor-2.jpg', 1400, 788, 'Resort landscape']]
+  .map(r => `<div><img src="${r[0]}" width="${r[1]}" height="${r[2]}" alt="${esc(r[3])}" loading="lazy"><p>${esc(r[3])}</p></div>`).join('');
 
-// WhatsApp link from the form
-const send = $('send');
+// WhatsApp message from the form
 const updateWa = () => {
   const f = id => $(id).value.trim();
   const lines = ['Hello Ar. Tanvir Al Shams,', f('f-msg'), '', f('f-name') && 'Name: ' + f('f-name'), f('f-phone') && 'Phone: ' + f('f-phone'), f('f-email') && 'Email: ' + f('f-email'), f('f-type') && 'Project: ' + f('f-type')].filter(x => x !== '' && x !== false);
-  send.href = 'https://wa.me/8801674136846?text=' + encodeURIComponent(lines.join('\n'));
+  $('send').href = 'https://wa.me/8801674136846?text=' + encodeURIComponent(lines.join('\n'));
 };
 $('form').addEventListener('input', updateWa);
 $('form').addEventListener('submit', e => e.preventDefault());
 updateWa();
 
+// search with cycling hints
+const hints = ['Dhaka', 'Residential', 'Resort', 'Gazipur', 'Basundhara', 'Interior'];
+let h = 0; setInterval(() => { if (!$('q').value) $('q').placeholder = hints[++h % hints.length]; }, 2600);
+$('q').addEventListener('input', e => { q = e.target.value; if (!$('v-home').classList.contains('on')) location.hash = cat ? cat : ''; drawIndex(); });
+
 // router
-const BASE_TITLE = document.title;
+const BASE = document.title;
 const route = () => {
-  const h = location.hash.slice(1);
-  let v = 'home';
-  if (h.startsWith('p-') && drawProject(h.slice(2))) v = 'project';
-  else if (['projects', 'about', 'contact'].includes(h)) v = h;
+  const hs = location.hash.slice(1);
+  let v = 'home'; cat = '';
+  if (hs.startsWith('p-') && drawProject(hs.slice(2))) v = 'project';
+  else if (['about', 'experience', 'studio', 'contact'].includes(hs)) v = hs;
+  else if (catLabel[hs]) cat = hs;
+  if (v === 'home') drawIndex();
   document.querySelectorAll('.view').forEach(s => s.classList.toggle('on', s.id === 'v-' + v));
-  document.querySelectorAll('nav a').forEach(a => a.classList.toggle('on', a.dataset.v === v || (v === 'project' && a.dataset.v === 'projects')));
-  if (v !== 'project') document.title = v === 'home' ? BASE_TITLE : `${v[0].toUpperCase() + v.slice(1)} | Ar Tanvir Al Shams`;
-  $('nav').classList.remove('open'); $('menu').setAttribute('aria-expanded', 'false');
+  document.querySelectorAll('#cats a').forEach(a => a.classList.toggle('on', a.dataset.c === cat));
+  document.querySelectorAll('#menu a').forEach(a => a.classList.toggle('on', a.dataset.v === v));
+  if (v !== 'project') document.title = v === 'home' ? (cat ? `${catLabel[cat]} | Ar Tanvir Al Shams` : BASE) : `${v[0].toUpperCase() + v.slice(1)} | Ar Tanvir Al Shams`;
+  closeMenu();
   window.scrollTo(0, 0);
 };
+const closeMenu = () => { $('hdr').classList.remove('menu-open'); $('burger').setAttribute('aria-expanded', 'false'); };
+$('burger').addEventListener('click', () => { const o = $('hdr').classList.toggle('menu-open'); $('burger').setAttribute('aria-expanded', String(o)); });
+document.addEventListener('click', e => { if (!e.target.closest('.home')) closeMenu(); });
+addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+
+// footer sections
+$('fcols').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const open = b.parentElement.classList.toggle('open'); b.setAttribute('aria-expanded', String(open));
+});
+$('top').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
 addEventListener('hashchange', route);
 route();
-
-$('menu').addEventListener('click', () => { const o = $('nav').classList.toggle('open'); $('menu').setAttribute('aria-expanded', String(o)); });
-addEventListener('scroll', () => $('hdr').classList.toggle('scrolled', scrollY > 8), { passive: true });
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>

@@ -8,11 +8,13 @@ A static site with no build step: `index.html`, `data.js` and the project images
 
 The site switches pages with the part of the address after `#`:
 
-- `#` home: hero, selected projects and the full project list
-- `#projects`: all projects, filterable by type
-- `#p-<project>`: one project, for example `#p-dreamway-lucentia`
-- `#about`: bio, specializations, experience and credentials
+- `#` home: every project in one long list, with its pictogram, name, location and image
+- `#residential`, `#resorts`, `#vacation-houses`, `#interiors`, `#mixed-use`: the list filtered by type
+- `#p-<project>`: one project, for example `#p-dreamway-lucentia`, with data on the left, a sideways gallery and text on the right
+- `#about`, `#experience`, `#studio`: background pages, also in the menu behind the three-line button
 - `#contact`: contact details and a form that opens WhatsApp
+
+The search box at the top filters the list by name, location or type. The footer's Email, Office, Phone and Social sections open with `+`.
 
 ## Editing projects
 
