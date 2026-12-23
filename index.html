@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ar Tanvir Al Shams | Best Architect in Bangladesh</title>
+<meta name="claude:search" content="Portfolio website of an architect in Dhaka, Bangladesh. Visitors browse residential towers, resorts and vacation houses as a project index with large renderings, open each project for its data and image gallery, read the architect's background and send a message by WhatsApp. Clean white architecture-studio layout with large type and full-width images.">
+<meta name="description" content="Ar. Tanvir Al Shams is the principal architect of IN LINE Architects BD in Dhaka, designing residential buildings, resorts, vacation houses and interiors across Bangladesh.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111111);--ink:light-dark(#111111,#f2f2f2);--mute:light-dark(#7d7d7d,#9a9a9a);--line:light-dark(#e4e4e4,#2a2a2a);--soft:light-dark(#f4f4f2,#1b1b1b);--acc:light-dark(#c8102e,#ff4d5e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%;height:auto;background:var(--soft)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1360px;margin:0 auto;padding:0 clamp(16px,3vw,40px)}
+.label{font-size:13px;color:var(--mute)}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid transparent}
+header.scrolled{border-color:var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:24px;height:68px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:600;font-size:15px;line-height:1.1}
+.mark{width:34px;height:34px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:13px;font-weight:600;letter-spacing:.02em}
+.logo small{display:block;font-weight:400;color:var(--mute);font-size:12px}
+nav{display:flex;gap:clamp(16px,3vw,44px);font-size:15px}
+nav a{padding:10px 0;color:var(--mute)}
+nav a:hover,nav a.on{color:var(--ink)}
+nav a.on::before{content:"";display:inline-block;width:6px;height:6px;background:var(--acc);margin-right:8px;vertical-align:2px}
+.menu{display:none;background:none;border:0;width:44px;height:44px;padding:10px;cursor:pointer}
+.menu i{display:block;height:2px;background:var(--ink);margin:6px 0}
+
+/* views */
+.view{display:none}.view.on{display:block}
+.title{font-size:clamp(52px,10vw,132px);font-weight:500;line-height:1;letter-spacing:-.03em;margin:clamp(40px,7vw,96px) 0 clamp(32px,5vw,64px)}
+
+/* home hero */
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);align-items:end;padding:clamp(24px,4vw,48px) 0 clamp(48px,6vw,88px)}
+.hero h1{font-size:clamp(44px,6.4vw,96px);font-weight:500;line-height:1;letter-spacing:-.03em;margin:0 0 24px}
+.hero p{font-size:clamp(17px,1.5vw,20px);max-width:30em;margin:0 0 28px}
+.hero .facts{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:14px;margin-bottom:32px}
+.hero .facts b{display:block;font-weight:500}
+.hero figure{margin:0;position:relative}
+.hero figure img{width:100%;aspect-ratio:4/4.4;object-fit:cover}
+.hero figcaption{display:flex;justify-content:space-between;gap:16px;margin-top:10px;font-size:13px;color:var(--mute)}
+.hero figcaption a{color:var(--ink)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 22px;border:1px solid var(--ink);font-size:14px;font-weight:500;cursor:pointer;background:none}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn:hover{border-color:var(--acc)}.btn.solid:hover{background:var(--acc);border-color:var(--acc);color:#fff}
+
+/* index list */
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-top:1px solid var(--ink);padding-top:14px;margin-bottom:40px}
+.sec-head h2{font-size:clamp(26px,3vw,40px);font-weight:500;letter-spacing:-.02em;margin:0}
+.sec-head a{font-size:14px;color:var(--mute)}.sec-head a:hover{color:var(--ink)}
+.row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,3vw,40px);padding-bottom:clamp(40px,5vw,72px)}
+.row .meta{text-align:right;padding-top:4px}
+.row .meta h3{font-size:clamp(20px,2vw,26px);font-weight:500;margin:0 0 4px;letter-spacing:-.01em}
+.row .meta .label{margin:0}
+.row .meta .type{margin-top:18px;font-size:14px}
+.row .pic{overflow:hidden}
+.row .pic img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .6s ease}
+.row:hover .pic img{transform:scale(1.025)}
+.row:nth-child(even){grid-template-columns:minmax(0,8fr) minmax(0,4fr)}
+.row:nth-child(even) .meta{order:2;text-align:left}
+
+/* list table */
+.list{border-top:1px solid var(--line);margin-bottom:clamp(56px,7vw,96px)}
+.li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,3fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:16px}
+.li span:nth-child(n+2){color:var(--mute);font-size:14px;align-self:center}
+
+/* band */
+.band{background:var(--ink);color:var(--bg);padding:clamp(48px,7vw,96px) 0;margin-top:clamp(40px,6vw,80px)}
+.band .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:end}
+.band h2{font-size:clamp(32px,4.6vw,64px);font-weight:500;line-height:1.05;letter-spacing:-.03em;margin:0}
+.band p{margin:0 0 20px;opacity:.75}
+.band .btn{border-color:var(--bg);color:var(--bg)}
+.band .btn.solid{background:var(--bg);color:var(--ink)}
+.band .btn.solid:hover{background:var(--acc);border-color:var(--acc);color:#fff}
+
+/* projects grid */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px}
+.filters button{min-height:44px;padding:0 18px;border:1px solid var(--line);background:none;cursor:pointer;font-size:14px}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px clamp(16px,2vw,28px);margin-bottom:clamp(56px,7vw,96px)}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:opacity .3s}
+.card:hover img{opacity:.85}
+.card h3{font-size:18px;font-weight:500;margin:14px 0 2px}
+.card p{margin:0}
+.empty{color:var(--mute);padding:24px 0}
+
+/* project detail */
+.pd{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:clamp(24px,4vw,56px);padding:clamp(32px,5vw,64px) 0}
+.pd aside{position:sticky;top:96px;align-self:start}
+.pd h1{font-size:clamp(32px,3.6vw,48px);font-weight:500;line-height:1.05;letter-spacing:-.02em;margin:0 0 6px}
+.pd dl{margin:32px 0;display:grid;gap:16px}
+.pd dt{font-size:13px;color:var(--mute)}
+.pd dd{margin:2px 0 0;font-size:15px}
+.pd .text p{font-size:17px;max-width:38em;margin:0 0 16px}
+.pd .text{margin:0 0 40px}
+.gal{display:grid;gap:clamp(12px,1.5vw,20px)}
+.gal img{width:100%}
+.pager{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--ink);padding:18px 0 72px;font-size:15px}
+.pager a span{display:block;font-size:13px;color:var(--mute)}
+.pager a:last-child{text-align:right}
+
+/* about */
+.about-top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);margin-bottom:clamp(56px,7vw,96px)}
+.about-top img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.about-top .lead{font-size:clamp(20px,2vw,26px);line-height:1.4;margin:0 0 24px;letter-spacing:-.01em}
+.about-top p{max-width:36em}
+.specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:32px 0 0}
+.specs div{background:var(--bg);padding:20px}
+.specs b{display:block;font-size:40px;font-weight:500;line-height:1;letter-spacing:-.02em;margin-bottom:8px}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,64px);margin-bottom:clamp(56px,7vw,96px)}
+.cv{border-top:1px solid var(--line)}
+.cv div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.cv b{font-weight:500}
+.cv span{color:var(--mute);font-size:14px}
+.cv em{font-style:normal;font-size:14px;grid-row:1/3;grid-column:2;text-align:right;color:var(--mute)}
+.tl{margin:8px 0 0;height:4px;background:var(--soft);grid-column:1/-1;position:relative}
+.tl i{position:absolute;top:0;bottom:0;background:var(--ink)}
+.tl i.now{background:var(--acc)}
+
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);margin-bottom:clamp(56px,7vw,96px)}
+.info{display:grid;gap:28px;align-content:start}
+.info .v{font-size:18px;line-height:1.5}
+.info .v a{border-bottom:1px solid var(--line)}
+.info .v a:hover{border-color:var(--acc)}
+.avail{display:inline-flex;align-items:center;gap:8px;font-size:14px}
+.avail::before{content:"";width:8px;height:8px;border-radius:50%;background:#22a45d}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+form label{display:grid;gap:6px;font-size:13px;color:var(--mute)}
+form .full{grid-column:1/-1}
+input,textarea{font:inherit;font-size:16px;color:var(--ink);background:none;border:0;border-bottom:1px solid var(--ink);padding:10px 0;border-radius:0}
+textarea{min-height:120px;resize:vertical}
+input:focus,textarea:focus{outline:none;border-color:var(--acc)}
+.note{font-size:13px;color:var(--mute);grid-column:1/-1;margin:0}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:40px 0 56px;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+footer h4{font-size:13px;font-weight:400;color:var(--mute);margin:0 0 10px}
+footer p{margin:0}
+footer a:hover{color:var(--acc)}
+.copy{grid-column:1/-1;color:var(--mute);font-size:13px;margin-top:24px}
+
+@media(max-width:900px){
+  nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--bg);flex-direction:column;gap:0;padding:8px clamp(16px,3vw,40px) 20px;border-bottom:1px solid var(--line)}
+  nav.open{display:flex}
+  nav a{padding:14px 0;font-size:20px;color:var(--ink)}
+  .menu{display:block}
+  .hero,.about-top,.contact,.band .wrap,.pd{grid-template-columns:minmax(0,1fr)}
+  .hero figure{order:-1}
+  .hero figure img{aspect-ratio:4/3.6}
+  .row,.row:nth-child(even){grid-template-columns:minmax(0,1fr);gap:14px}
+  .row .meta,.row:nth-child(even) .meta{order:2;text-align:left;padding:0}
+  .row .meta .type{margin-top:6px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pd aside{position:static}
+  .cols{grid-template-columns:minmax(0,1fr)}
+  footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+  .grid{grid-template-columns:minmax(0,1fr)}
+  .li{grid-template-columns:minmax(0,1fr) auto}.li span:nth-child(3){display:none}
+  form{grid-template-columns:minmax(0,1fr)}
+  .specs{grid-template-columns:minmax(0,1fr)}.specs b{font-size:28px}
+  .logo small{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header id="hdr">
+  <div class="wrap bar">
+    <a class="logo" href="#" aria-label="Tanvir Al Shams, home"><span class="mark">TS</span><span>Ar. Tanvir Al Shams<small>IN LINE Architects BD</small></span></a>
+    <nav id="nav">
+      <a href="#projects" data-v="projects">Projects</a>
+      <a href="#about" data-v="about">About</a>
+      <a href="#contact" data-v="contact">Contact</a>
+    </nav>
+    <button class="menu" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<main>
+  <!-- HOME -->
+  <section class="view" id="v-home">
+    <div class="wrap">
+      <div class="hero">
+        <div>
+          <h1>Ar. Tanvir Al&nbsp;Shams</h1>
+          <p>Principal architect of IN LINE Architects BD in Dhaka, designing functional, sustainable and aesthetically compelling buildings from concept to completion.</p>
+          <div class="facts">
+            <div><b>9 years</b><span class="label">in practice, since 2017</span></div>
+            <div><b>19 projects</b><span class="label">residential, resorts, interiors</span></div>
+            <div><b>Dhaka</b><span class="label">Bangladesh</span></div>
+          </div>
+          <div class="btns">
+            <a class="btn solid" href="#projects">View projects</a>
+            <a class="btn" href="#contact">Start a project</a>
+          </div>
+        </div>
+        <figure>
+          <a href="#p-dreamway-lucentia"><img src="img/dreamway-lucentia-2.jpg" width="1170" height="1116" alt="Dreamway Lucentia, a high-rise residential tower with planted balconies"></a>
+          <figcaption><a href="#p-dreamway-lucentia">Dreamway Lucentia</a><span>High-rise residential, Dhaka</span></figcaption>
+        </figure>
+      </div>
+
+      <div class="sec-head"><h2>Selected projects</h2><a href="#projects">All projects</a></div>
+      <div id="index"></div>
+
+      <div class="sec-head"><h2>More projects</h2><a href="https://www.behance.net/tanvirshams1" target="_blank" rel="noopener">See all on Behance</a></div>
+      <div class="list" id="more-home"></div>
+    </div>
+    <div class="band">
+      <div class="wrap">
+        <h2>Planning a home, resort or apartment building?</h2>
+        <div>
+          <p>Send a message on WhatsApp or by email. I am available for freelance commissions across Bangladesh.</p>
+          <div class="btns"><a class="btn solid" href="#contact">Contact</a><a class="btn" href="#about">About me</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="view" id="v-projects">
+    <div class="wrap">
+      <h1 class="title">Projects</h1>
+      <div class="filters" id="filters" role="group" aria-label="Filter projects by type"></div>
+      <div class="grid" id="grid"></div>
+      <div class="sec-head"><h2>Also designed</h2><a href="https://www.behance.net/tanvirshams1/projects" target="_blank" rel="noopener">Behance</a></div>
+      <div class="list" id="more-all"></div>
+    </div>
+  </section>
+
+  <!-- PROJECT DETAIL -->
+  <section class="view" id="v-project">
+    <div class="wrap" id="pd"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="view" id="v-about">
+    <div class="wrap">
+      <h1 class="title">About</h1>
+      <div class="about-top">
+        <img src="img/itqaan-musafir-mazil-jolshiri-0.jpg" width="1240" height="1240" alt="ITQAAN Musafir Mazil at dusk, a brick and glass apartment building" loading="lazy">
+        <div>
+          <p class="lead">I am a passionate lead architect with experience in design development, construction documentation and project coordination.</p>
+          <p>I specialize in transforming concepts into functional, sustainable and aesthetically compelling architectural solutions. I enjoy working collaboratively with multidisciplinary teams and managing projects from concept to completion, ensuring quality, efficiency and client satisfaction. My goal is to create meaningful spaces that respond to both user needs and environmental context.</p>
+          <p>Today I lead IN LINE Architects BD as founder and principal architect, from our studio in Basundhara, Dhaka.</p>
+          <div class="specs">
+            <div><b>Architecture</b><span class="label">Architectural design</span></div>
+            <div><b>Interiors</b><span class="label">Interior design</span></div>
+            <div><b>Buildings</b><span class="label">Building design</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="cols">
+        <div>
+          <div class="sec-head"><h2>Experience</h2></div>
+          <div class="cv" id="exp"></div>
+        </div>
+        <div>
+          <div class="sec-head"><h2>Credentials</h2></div>
+          <div class="cv" id="cred"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="view" id="v-contact">
+    <div class="wrap">
+      <h1 class="title">Contact</h1>
+      <div class="contact">
+        <div class="info">
+          <div><div class="label">Name</div><div class="v">Tanvir Al Shams<br>Principal Architect, IN LINE Architects BD</div></div>
+          <div><div class="label">Studio</div><div class="v">574/I Basundhara Residential Area<br>Dhaka 1229, Bangladesh</div></div>
+          <div><div class="label">Mobile</div><div class="v"><a href="tel:+8801674136846">+880 1674-136846</a><br><a href="tel:+8801810080906">+880 1810-080906</a></div></div>
+          <div><div class="label">Email</div><div class="v"><a href="mailto:tanvirshams34@gmail.com">tanvirshams34@gmail.com</a><br><a href="mailto:inlinearchitectsbd@gmail.com">inlinearchitectsbd@gmail.com</a></div></div>
+          <div><div class="label">Online</div><div class="v"><a href="https://www.behance.net/tanvirshams1" target="_blank" rel="noopener">Behance</a> &nbsp; <a href="https://www.facebook.com/tanvir.alsams" target="_blank" rel="noopener">Facebook</a></div></div>
+          <span class="avail">Available for freelance</span>
+        </div>
+        <form id="form" novalidate>
+          <label>Name<input id="f-name" name="name" autocomplete="name"></label>
+          <label>Phone<input id="f-phone" name="phone" type="tel" autocomplete="tel"></label>
+          <label>Email<input id="f-email" name="email" type="email" autocomplete="email"></label>
+          <label>Project type<input id="f-type" name="type" placeholder="House, apartment, resort, interior"></label>
+          <label class="full">Message<textarea id="f-msg" name="message"></textarea></label>
+          <div class="full btns"><a class="btn solid" id="send" href="https://wa.me/8801674136846" target="_blank" rel="noopener">Send on WhatsApp</a></div>
+          <p class="note">Opens WhatsApp with your message to +880 1674-136846. Nothing is sent until you press send there.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><h4>Studio</h4><p>IN LINE Architects BD<br>574/I Basundhara R/A<br>Dhaka 1229, Bangladesh</p></div>
+    <div><h4>Mobile</h4><p><a href="tel:+8801674136846">+880 1674-136846</a><br><a href="tel:+8801810080906">+880 1810-080906</a></p></div>
+    <div><h4>Email</h4><p><a href="mailto:tanvirshams34@gmail.com">tanvirshams34@gmail.com</a><br><a href="mailto:inlinearchitectsbd@gmail.com">inlinearchitectsbd@gmail.com</a></p></div>
+    <div><h4>Follow</h4><p><a href="https://www.behance.net/tanvirshams1" target="_blank" rel="noopener">Behance</a><br><a href="https://www.facebook.com/tanvir.alsams" target="_blank" rel="noopener">Facebook</a></p></div>
+    <p class="copy">© Ar. Tanvir Al Shams. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script>
+{
+const P = window.PROJECTS || [], MORE = window.MORE || [];
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const img = (f, alt, lazy = true) => `<img src="${esc(f[0])}" width="${f[1]}" height="${f[2]}" alt="${esc(alt)}"${lazy ? ' loading="lazy"' : ''}>`;
+
+// home index
+$('index').innerHTML = P.slice(0, 6).map(p => `
+  <a class="row" href="#p-${p.slug}">
+    <div class="meta"><h3>${esc(p.name)}</h3><p class="label">${esc(p.loc)}</p><p class="type">${esc(p.type)}</p></div>
+    <div class="pic">${img(p.imgs[0], p.name)}</div>
+  </a>`).join('');
+
+const moreRows = list => list.map(m => `<div class="li"><span>${esc(m.name)}</span><span>${esc(m.loc)}</span><span>${esc(m.cat)}</span></div>`).join('');
+const restAsList = P.slice(6).map(p => ({ name: p.name, loc: p.loc, cat: p.type, slug: p.slug }));
+$('more-home').innerHTML = restAsList.map(m => `<a class="li" href="#p-${m.slug}"><span>${esc(m.name)}</span><span>${esc(m.loc)}</span><span>${esc(m.cat)}</span></a>`).join('') + moreRows(MORE);
+$('more-all').innerHTML = moreRows(MORE);
+
+// projects grid + filters
+const cats = ['All', ...new Set(P.map(p => p.cat))];
+let cat = 'All';
+const drawGrid = () => {
+  const list = P.filter(p => cat === 'All' || p.cat === cat);
+  $('grid').innerHTML = list.length ? list.map(p => `
+    <a class="card" href="#p-${p.slug}">${img(p.imgs[0], p.name)}<h3>${esc(p.name)}</h3><p class="label">${esc(p.loc)} · ${esc(p.type)}</p></a>`).join('')
+    : '<p class="empty">No projects in this group yet.</p>';
+  $('filters').innerHTML = cats.map(c => `<button type="button" data-c="${esc(c)}" aria-pressed="${c === cat}">${esc(c)}</button>`).join('');
+};
+$('filters').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; cat = b.dataset.c; drawGrid(); });
+drawGrid();
+
+// project detail
+const drawProject = slug => {
+  const i = P.findIndex(p => p.slug === slug);
+  if (i < 0) return false;
+  const p = P[i], prev = P[(i - 1 + P.length) % P.length], next = P[(i + 1) % P.length];
+  const rows = [['Location', p.loc], ['Client', p.client], ['Typology', p.type], ['Published', p.year], ['Architect', 'Ar. Tanvir Al Shams']].filter(r => r[1]);
+  $('pd').innerHTML = `
+    <div class="pd">
+      <aside>
+        <h1>${esc(p.name)}</h1>
+        <p class="label">${esc(p.loc)}</p>
+        <dl>${rows.map(r => `<div><dt>${r[0]}</dt><dd>${esc(r[1])}</dd></div>`).join('')}</dl>
+        <div class="btns"><a class="btn" href="${esc(p.behance)}" target="_blank" rel="noopener">View on Behance</a></div>
+      </aside>
+      <div>
+        <div class="text">${p.text.map(t => `<p>${esc(t)}</p>`).join('')}</div>
+        <div class="gal">${p.imgs.map((f, k) => img(f, `${p.name}, image ${k + 1}`, k > 0)).join('')}</div>
+      </div>
+    </div>
+    <div class="pager">
+      <a href="#p-${prev.slug}"><span>Previous</span>${esc(prev.name)}</a>
+      <a href="#p-${next.slug}"><span>Next</span>${esc(next.name)}</a>
+    </div>`;
+  document.title = `${p.name} | Ar Tanvir Al Shams`;
+  return true;
+};
+
+// about
+const exp = [
+  ['IN LINE Architects BD', 'Founder & Principal Architect', '2020 – Present', 2020, 2027],
+  ['Dreamway Holdings Ltd', 'Lead Architect', '2024 – 2026', 2024, 2026],
+  ['Arch Lab', 'Design Architect', '2019 – 2020', 2019, 2020],
+  ['Architects and Associates', 'Design Assistant', '2018 – 2019', 2018, 2019],
+  ['Volume Zeero Bangladesh', 'Junior Architect', '2017', 2017, 2018]
+];
+const y0 = 2017, y1 = 2027, pct = y => (y - y0) / (y1 - y0) * 100;
+$('exp').innerHTML = exp.map(e => `<div><b>${esc(e[0])}</b><em>${esc(e[2])}</em><span>${esc(e[1])}</span>
+  <div class="tl" aria-hidden="true"><i class="${e[4] > 2026 ? 'now' : ''}" style="left:${pct(e[3])}%;width:${pct(e[4]) - pct(e[3])}%"></i></div></div>`).join('');
+const cred = [
+  ['B.Sc. in Architecture', 'State University of Bangladesh', 'Education'],
+  ['MIAB', 'Member, Institute of Architects Bangladesh', 'Membership'],
+  ['Best Innovative Idea', 'Dreamway Holdings Ltd', 'Award, 2026'],
+  ['Software', 'AutoCAD, SketchUp, 3ds Max, Photoshop', 'Skills'],
+  ['Languages', 'Bangla (native), English (conversational)', 'Languages']
+];
+$('cred').innerHTML = cred.map(c => `<div><b>${esc(c[0])}</b><em>${esc(c[2])}</em><span>${esc(c[1])}</span></div>`).join('');
+
+// WhatsApp link from the form
+const send = $('send');
+const updateWa = () => {
+  const f = id => $(id).value.trim();
+  const lines = ['Hello Ar. Tanvir Al Shams,', f('f-msg'), '', f('f-name') && 'Name: ' + f('f-name'), f('f-phone') && 'Phone: ' + f('f-phone'), f('f-email') && 'Email: ' + f('f-email'), f('f-type') && 'Project: ' + f('f-type')].filter(x => x !== '' && x !== false);
+  send.href = 'https://wa.me/8801674136846?text=' + encodeURIComponent(lines.join('\n'));
+};
+$('form').addEventListener('input', updateWa);
+$('form').addEventListener('submit', e => e.preventDefault());
+updateWa();
+
+// router
+const BASE_TITLE = document.title;
+const route = () => {
+  const h = location.hash.slice(1);
+  let v = 'home';
+  if (h.startsWith('p-') && drawProject(h.slice(2))) v = 'project';
+  else if (['projects', 'about', 'contact'].includes(h)) v = h;
+  document.querySelectorAll('.view').forEach(s => s.classList.toggle('on', s.id === 'v-' + v));
+  document.querySelectorAll('nav a').forEach(a => a.classList.toggle('on', a.dataset.v === v || (v === 'project' && a.dataset.v === 'projects')));
+  if (v !== 'project') document.title = v === 'home' ? BASE_TITLE : `${v[0].toUpperCase() + v.slice(1)} | Ar Tanvir Al Shams`;
+  $('nav').classList.remove('open'); $('menu').setAttribute('aria-expanded', 'false');
+  window.scrollTo(0, 0);
+};
+addEventListener('hashchange', route);
+route();
+
+$('menu').addEventListener('click', () => { const o = $('nav').classList.toggle('open'); $('menu').setAttribute('aria-expanded', String(o)); });
+addEventListener('scroll', () => $('hdr').classList.toggle('scrolled', scrollY > 8), { passive: true });
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
